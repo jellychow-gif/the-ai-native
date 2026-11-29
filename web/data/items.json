@@ -156,10 +156,10 @@
     }
   ],
   "current_issue_number": 10,
-  "generated_at": "2026-11-28T14:52:31.711329+00:00",
+  "generated_at": "2026-11-29T14:53:23.325812+00:00",
   "min_score_threshold": 9,
-  "item_count": 148,
-  "featured_count": 9,
+  "item_count": 150,
+  "featured_count": 8,
   "items": [
     {
       "id": 1047,
@@ -191,6 +191,68 @@
       "score_reasoning": "微软自愿离职非裁员，是AI时代管理新范式，CHRO必读",
       "total_score": 14,
       "is_featured": false
+    },
+    {
+      "id": 1477,
+      "url": "https://www.saastr.com/dont-brainstorm-what-your-ai-agent-should-do-your-support-queue-is-the-spec/",
+      "title": "Don’t Brainstorm What Your AI Agent Should Do. How Owner Had Its Support Queue Write the Spec",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "用支持工单写Agent规格 / TICKETS AS SPEC",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "Owner 公司用几十万张历史客服工单作为需求池，聚类出约 2000 个操作，按解决耗时排序，既生成 Agent 路线图又生成评测集。Agent 上线两个月处理数万次对话，周增 30%。",
+      "why_matters": "工单是最高强度的需求信号，按耗时排序让 Agent 早期功能直击支持成本最高点，评测集几乎零成本构建，大幅降低 Agent 开发中的核心不确定性。",
+      "org_implication": "Agent 被当作平台的另一个客户端，各产品团队直接向 Agent 交付本领域能力，用工单聚类后的优先级列表指导各团队排期，替代中央 AI 团队统一规划。",
+      "talent_implication": "产品经理需要掌握用 LLM 聚类工单、解读操作分组的能力；客服分析师负责为操作组标注耗时与风险等级；各团队需具备将真实失败对话转化为回归用例的工程习惯。",
+      "hr_operating_implication": "HR 应把「从支持工单提炼需求」纳入 PM 和客服分析师的胜任力模型，在招聘和培训中强调数据驱动需求发现能力，并建立支持团队与产品团队的例行工单评审机制。",
+      "prediction": "一年内，所有运营 Agent 的 SaaS 公司都会把工单导出与聚类作为路线图启动的标准步骤，工时节省将取代票数成为第一排序指标。",
+      "ano_dimension": "Decision Making",
+      "long_form_zh": "Daniel Ternyak 打开的不是产品路线图，是客服工单系统。屏幕上是 Owner 过去几年积累的几十万条支持记录，每一条都写着某个餐厅老板在深夜或午市打烊后卡住的那一步：改营业时间、处理退款、给菜单上的牛油果酱调价。Owner 是家做餐饮 SaaS 的公司，年营收九位数、增速三位数，但他们的 AI Agent 不是从头脑风暴开始，是从这里开始。\n\n他们做了一件事：把工单当成产品需求池。先建一个内部工具叫 Eval Dash，把所有历史工单按解决耗时排序，再把相似请求聚成组。几十万张工单收敛成大约 2000 个可执行操作——改周日营业时间、发退款、更新某个门店的菜单价格。这 2000 个操作接着做两份工作。一份变成路线图，优先级就是支持团队花在上面的总时长；另一份变成评测集，Agent 每改一次模型、每上一个新功能，都要先跑过这些真实案例。Daniel 在写 Owner Agent 的复盘时没有讲宏大愿景，他讲的是这句话：「Nobody had to guess what restaurant owners wanted the agent to do. Years of support tickets already said so.」\n\n工单是公司能拿到的最强需求信号。客户停下手里的活来求助，说明他自己搞不定这件事。这比问卷、比投票、比产品经理坐在会议室里猜要硬得多。按解决耗时而不是票数排序也很关键。一个「关错门店」的请求可能一年只出现十次，但每次都要支持团队花四十分钟去核对和撤销，它就该排在「改个错别字」前面。Owner 用这个规则让 Agent 早期的每一个功能都对着成本最高的地方打，上线第一周就开始省人力。\n\n评测集几乎零成本这件事被低估了。做 Agent 最难的部分不是让它能干活，是知道它干对了没有，尤其是在下一次模型升级之后。大多数团队会在上线后补测试用例，Owner 的用例来自真实请求，而且每一单都有真人已经给出的正确答案。他们把每个失败对话都转成离线评测案例，修好之后放进回归测试套件。这像是一个永远不会漏掉旧问题的 CI 流水线。\n\n上线之后，Owner 没有换思路。他们做了两个内部系统。一个叫 Owner Agent Insights，给生产环境的每一段对话打分，维度是能力覆盖、完成度、速度和用户反馈，同时追踪每个工具被老板们批准或拒绝的频率。当客户反复要求 Agent 还做不到的事情，Insights 会把这条需求写成推荐工具，在 Slack 里发给负责那个领域的产品团队。另一个叫 Forge，是个后台编码 Agent 平台。对话失败后，Forge 把它做成新的评测案例，自动修代码，跑全量测试，通过之后这个案例就留在套件里永远盯着。\n\n支撑这个飞轮的是一套反中心化的组织设计。Owner 把 Agent 当成平台的一个客户，和仪表盘、手机 App 平起平坐。每个产品团队直接往 Agent 里送自己领域的能力，不等中央 AI 团队排期。25 周合并 829 个 PR，241 个工具覆盖 27 个产品领域。这个数字不是靠一个精英突击队堆出来的，是靠每个团队盯着自己工单分组里的前二十个操作各自出货。但 Organ 的实践也暴露了规模化的一个坑：工具超过 200 个之后，每次请求都加载全部工具会撑爆模型上下文，质量反而下降。现在的方案是只加载相关工具，让「给牛油果酱涨价」只调用 3 个菜单工具，而不是 241 个。\n\n权限和风控也被做进骨子里。Agent 拿到的权限和它所代表的用户完全一样，用户在仪表盘上不能改的特殊营业时间，Agent 也不能改。每个工具都标了错误成本等级，查今日销售额是低风险，关店一天是高成本，高成本的要多一层确认。所有修改在执行前都会逐条列出变更前后对比，老板可以逐项批准或拒绝。兜底的是人类支持人员，Agent 搞不定就带着完整对话转接。\n\n这套打法可以复制。你不需要 Owner 的体量。导出 Zendesk、Intercom、Gorgias 里的工单，让 LLM 把票聚成操作组，会得到几百到两三千个动作。按「频次×单均耗时」排序，先做前二十个。把已经解决的历史工单变成初始测试集，因为正确答案已经存在。上线后给真实对话打分，把未覆盖的需求推到对应团队，把每个失败变成新的测试用例。\n\n写在最后：周一回到公司，别先开 Agent 脑暴会。先让数据分析团队把过去两年的工单导出来，按主题聚类，再让客服负责人给每个聚类标注平均解决耗时。拿着这张排序表去和产品负责人开第一次 Agent 路线图会议。你们不是要猜客户要什么，客户已经用几十万张工单告诉过你们了。",
+      "preview_hook": "Owner 把几十万张工单聚成 2000 个操作，AI Agent 路线图和评测集一次成型，上线两个月周增 30%。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-11-28T15:00:01+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 5,
+      "frontier_score": 4,
+      "score_reasoning": "用客服工单反推Agent路线图与评测集，241工具/27领域数据详实，为组织AI落地提供可复制范式",
+      "total_score": 13,
+      "is_featured": true
+    },
+    {
+      "id": 1475,
+      "url": "https://www.saastr.com/top-10-learnings-from-databricks-cro-ron-gabrisko-on-scaling-sales-from-under-1m-to-a-200b-company/",
+      "title": "Top 10 Learnings From Databricks CRO Ron Gabrisko on Scaling Sales From Under $1M to a $200B Company",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "销售组织AI化 / AI-NATIVE SALES ORG",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "Databricks CRO Ron Gabrisko 在 SaaStr 播客中分享了销售组织在 AI 代理驱动下的十大变化：AE 面试现场搭 Genie demo、全年持续认证、60% 时间在客户现场、AI 代理接管研究准备和提案、SDR 编制零增长、外呼回复率从 1-2% 升至 6-10%、AE 覆盖全域买家、演示从 PPT 转向可运行构建、用户免费换消费增长。",
+      "why_matters": "这是首个由 CRO 亲述的销售组织 AI 化完整案例，证明 AI 代理不替代销售，而是重构销售工作流和编制结构，让销售回归客户关系和战略对话。对正在设计 AI 原生组织的 CHRO 有直接参照价值。",
+      "org_implication": "销售组织从按职能堆人头转向按工作流重分配：AI 代理负责案头工作，SDR 编制冻结但保留培养功能，AE 客户覆盖范围从单点买家扩展到 CFO/CMO/CEO 全域决策链。编制增长和生产力解耦。",
+      "talent_implication": "AE 的核心能力从话术和产品知识转向现场构建、行业叙事和 CEO 级沟通。招聘必须用真实工具和真实账号做限时构建测试。SDR 成为未来 AE 的蓄水池，但选拔标准向 AI 原生、能自己写应用的人倾斜。",
+      "hr_operating_implication": "HR 需要把认证体系从入职培训改成全年持续认证，按产品迭代节奏更新 pitch 和 demo 认证标准。同时重写 AE 和 SDR 的 JD 和晋升路径，把 AI 工具熟练度、客户时间占比和战略层级渗透纳入考核指标。",
+      "prediction": "2026 年底前，头部 B2B 软件公司会普遍采用「限时构建 demo」作为 AE 招聘硬性环节，同时 SDR 编制继续冻结但保留 20-30% 作为新人学院，全员认证改为季度更新制。",
+      "ano_dimension": "Agent Workforce",
+      "long_form_zh": "Ron Gabrisko 拿一个真实客户账号开始面试。不是让他做 PPT，不是让他讲销售方法论。候选人拿到的是 Genie 权限，限时搭出一个针对这家公司的 demo，然后对着面试官走一遍 CEO 级别的 AI 提案。Databricks 用这个动作筛掉所有只会念产品功能的人。\n\nRon 加入 Databricks 时，公司 ARR 不到 100 万美元。现在 Databricks 估值 2000 亿美元，ARR 数十亿美元，Ron 从头到尾管销售。2024 年 10 月之后，销售这个职能的底层逻辑变了。他跟 SaaStr 的 Sam Blond 说，销售的基本功没变：准备、关系、客户研究、毅力、情商和智商。但围绕这些基本功的一切——招聘、培训、获客、演示、定价——全部被 AI 代理重构了。\n\nDatabricks 的 AE 面试变成了实战演练。候选人自己挑一个客户账号，做一份面向 CEO 的 AI 提案，针对这家公司所在行业讲清楚 Databricks 会怎么改变它的业务。然后现场用 Genie 搭 demo，展示产出和结果。Ron 的逻辑很简单：他的 AE 平时就要给 Pepsi、Rivian 这样的客户搭定制 demo，面试当然要测这个能力。除了实战测试，背调和内推仍然起作用，但所有候选人必须线下见一面。\n\n入职之后，认证贯穿全年。Databricks 的 bootcamp 覆盖全产品线，然后对 CEO 级提案和行业化 Genie demo 做认证，并且全年持续认证。Ron 说销售已经偏离了大局叙事，他要的是能对 CEO 讲清楚业务可能的销售。他打棒球，所以用棒球的规矩要求团队：练习时间是比赛的 10 倍。\n\n「每个 Databricks 销售必须通过 Genie 认证，公司用 Databricks 跑 Databricks，销售在手机上用 Genie。」\n\nRon 最老的一条规矩是「sell from your feet, not your seat」——从脚上卖，不从座位上卖。他认为疫情让很多销售团队丢掉了这个习惯。他的目标是至少 60% 的销售时间花在客户面前。每周节奏很具体：周一和周五做准备工作，周二到周四在路上见客户。跟客户的时间多，是因为 AI 代理接走了原本压在销售身上的案头工作。\n\nDatabricks 在 Genie 上搭了一组代理，覆盖客户研究、演示准备、高管简报、提案、领英联系人筛选和个性化外联。Ron 说这些代理直接提升了销售人效，省出来的时间才让 60% 的客户时间变得现实。\n\n最反直觉的数据是 SDR 编制。Databricks 还在大量增加 AE 和解决方案架构师，但 SDR 团队人数没动过。Ron 说这是生产力的结果：外呼、潜客信号、联系人和活动全部自动化，个性化细到具体的人。他还承认数据和 AI 市场处于史上最热阶段，入站线索帮了大忙。如果今天从零创业，他会建一个小型 demand gen 团队加上背后的工具。\n\n对外呼回复率的变化，Ron 给了一个对比数字。旧模式是把 5000 个联系人丢进「自动垃圾邮件机」，全量发送，回复率 1-2%。现在一对一定制外联，回复率 6-10%。他的结论是这不代表销售不重要。只要公司还在买软件，就需要人来卖，因为成交依赖关系、信任和教会客户从产品里拿价值。销售现在把更多时间花在这些事情上。\n\n「只要公司还在买软件，就需要人来卖。成交依赖关系、信任和教会客户从产品里拿价值。」\n\nRon 留着 SDR 团队，是因为那是未来 AE 的蓄水池。很多 Databricks 的 SDR 后来都升成了 AE。他的问题很直接：那些把 SDR 砍到零的公司，以后谁来教新销售怎么卖你的产品？他预计 SDR 团队会逐渐缩小，但希望保留某种形式的学院，让年轻销售有路径进入 AE 或管理层。否则 AE 只能全部外部招聘，没人带下一代。他最好的销售里有几个就是这么长起来的，他们跟 AI 一起长大，用 Genie 和 LLM 写自己的程序和应用。\n\nAE 的职责边界也在变。Ron 要 AE 自己触达新部门、新客户和新决策人。他的原话是：「You're the CEO of your account.」覆盖客户全域是 AE 的活，不是 SDR 的活。买家结构也变了。Databricks 早年主要卖给 IT 部门，现在 AI 是 CEO 级项目，业务负责人要自己搭应用，客户从 CFO、CMO 到 CIO、CEO 全都进场。Ron 的团队花更多时间进客户最战略性的项目，自动化省出来的时间就是用来覆盖这些买家的。\n\n演示标准升级为「带一个能跑的东西来」。Ron 说 forward deployed engineer 模式起飞了，客户现在要看到你能交付什么。拿着 PPT 去见客户不灵了。构建物不一定要跑在客户生产数据上，但要在看起来像他们行业和公司的哑数据上跑通。Databricks 关单的方式是：给客户看针对某具体场景搭出来的东西，比如供应链预测或断货预警，然后部署。大零售商和药企都这么拿下过。\n\n定价上，Ron 讲了一个更狠的例子。Databricks 曾经按用户收 1000 美元，他把用户免费开放，消费量飙升。他管消费定价叫 Databricks 做过最聪明的决定之一。客户数据和查询量涨，Databricks 就涨。AI 代理会把这个趋势放大，他预计未来是几百万个代理跟人一起查询数据。他早期就跟几家 AI 编程公司说，按用户定价做不大。那些公司后来都改成按 token 用量定价。找基本单元的原则是：这个单元要能随时间扩大，并且跟踪客户价值。\n\n写在最后\n\nRon Gabrisko 给出了一个 2025 年销售组织 AI 化的完整样板。CHRO 能直接抄的动作有三条。第一，把关键岗位招聘从面试问答改成带真实工具、真实账号的限时构建，候选人必须产出可展示的工作结果。第二，把认证从入职事件变成全年持续动作，销售和解决方案团队每季度重新认证核心 pitch 和 demo，认证标准随产品迭代更新。第三，重新定义编制模型：AI 代理接走案头工作后，SDR 编制可以冻结，但保留作为新人培养管道；AE 的客户覆盖范围扩大，考核从活动量转向客户时间占比和战略层级渗透。周一早上就可以开始改 JD、改认证日历、改 SDR 晋升路径。",
+      "preview_hook": "Databricks CRO Ron Gabrisko 把 AI 代理塞进销售招募、认证、SDR 编制和客户拜访，AE 面试直接现场搭 Genie demo，SDR 人数零增长却撑起 AE 扩编。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-11-28T15:00:32+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 5,
+      "frontier_score": 4,
+      "score_reasoning": "Databricks销售组织围绕AI代理重构招聘、认证、SDR编制与客户覆盖，含具体数据，对CHRO极具借鉴。",
+      "total_score": 13,
+      "is_featured": true
     },
     {
       "id": 1456,
@@ -252,7 +314,7 @@
       "frontier_score": 4,
       "score_reasoning": "以SaaStr自身3人20智能体实践，揭示智能体时代工作节奏与审批瓶颈重构",
       "total_score": 13,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1384,
@@ -872,7 +934,7 @@
       "frontier_score": 4,
       "score_reasoning": "以Anthropic 6000人对比谷歌Meta，提出AI原生组织最小团队规划法，含多案例与数据，对CHRO有范式启发。",
       "total_score": 12,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1399,
@@ -2391,7 +2453,7 @@
       "frontier_score": 3,
       "score_reasoning": "Atlassian高管谈AI时代PM角色演变与招聘初级员工实践，有具体案例但偏产品管理而非HR组织重塑",
       "total_score": 10,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1378,
