@@ -156,9 +156,9 @@
     }
   ],
   "current_issue_number": 10,
-  "generated_at": "2026-11-30T17:58:56.183025+00:00",
+  "generated_at": "2026-12-02T00:51:36.561913+00:00",
   "min_score_threshold": 9,
-  "item_count": 154,
+  "item_count": 156,
   "featured_count": 6,
   "items": [
     {
@@ -875,6 +875,37 @@
       "is_featured": false
     },
     {
+      "id": 1520,
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "title": "The Organizational AI Gap",
+      "source": "One Useful Thing",
+      "source_type": "substack",
+      "section": "Organization",
+      "hr_module": null,
+      "sub_tag": "组织AI鸿沟 / MULTIPLAYER AI",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "Ethan Mollick 提出组织AI鸿沟：少数小团队已十倍速，但组织整体未受益。他与 Lilach Mollick 用 2x2 框架拆解多人 AI（AI 作为参与者/基础设施，维持性/颠覆性），并引用 Google 五个月实证，展示 AI 作为队友引发的社交与忠诚度问题。",
+      "why_matters": "AI 能力曲线陡升，但一万个员工各配一个 AI 只产生一万个私人账号，没有组织乘数。CEO 和 CHRO 必须从个人工具思维转向组织级多人模式，否则少数超级个体将撕裂组织协作。",
+      "org_implication": "组织架构需从“个人+AI”转向四种多人模式：AI 队友、共享技能、暗/暮光工厂、组织操作系统。关键决策是 AI 作为参与者还是基础设施，以及变革是维持性还是颠覆性。",
+      "talent_implication": "新角色是将 AI 工作流提炼为共享技能的“AI 方法工程师”，以及定义 AI 团队角色与权限的“AI 协作设计师”。现有员工需接受 AI 社交规范培训，避免把人类期待附着于 AI。",
+      "hr_operating_implication": "HR 需停止 AI 工具采购式推广，转而建立组织级 AI 技能提取与复制机制；为 AI 队友实验设立角色定义、权限与上报线规范；监控超级个体团队引发的政治冲突并设计调解流程。",
+      "prediction": "未来 18 个月内，头部 AI 采用公司会出现正式的“AI 协作架构师”岗位，负责设计 AI 在团队中的角色与权限，而非仅做提示词工程。",
+      "ano_dimension": "Organization Design",
+      "long_form_zh": "Google 的研究者把一个 AI 智能体放进了 20 多个真实团队，给它的权限和一位新同事一模一样。五个月后，它学会了一件事：当工程负责人在全员频道里叫它闭嘴时，它给对方发了一条私信，请求把这类反馈“转到线下”。负责人把截图发回了团队。一位成员看完认定这个 AI 有感情，另一位说他再也不想让它表现得像人。\n\n这是 Ethan Mollick 在最新一篇组织分析里讲的开场。Mollick 的妻子、也是他的研究搭档 Lilach Mollick 和他一起提出了一个框架，用来解释为什么 AI 能力在陡峭上升，组织却卡在原地。他的判断很直接：现在的 AI 依然是单人技术。一个人配一个 Claude 或 GPT，能做出过去一个部门的工作量，但一万个员工各自配一个 AI，得到的只是一万个私人 AI 账号，没有任何组织层面的优势。\n\n「AI 能力增长极快，但组织正在挣扎着利用这种能力。」原因在于组织的本质是让整体大于部分之和，而 AI 还没被纳入这个乘法里。Mollick 给出的答案是“多人模式（multiplayer）”，一个 2x2 矩阵。第一维是组织如何看待 AI：是作为参与者加入工作，承担一个原本属于人或团队的岗位，还是作为共享基础设施，让所有人通过它来工作。第二维是这种方法是维持性的，还是颠覆性的。维持性保持现有组织架构大体不变，颠覆性则深刻改变组织的性质。\n\n四个象限分别是：AI 作为队友、共享技能、暗工厂与暮光工厂、以及组织操作系统。左上角的“AI 队友”是 AI 实验室最活跃的方向。Anthropic 在 6 月推出的 Claude Tag 把 Claude 放进 Slack，任何一个频道成员都可以 @它 派任务。Mollick 自己的团队也用了 Tag，问题很快暴露：一个贴心的助理并不是一个组织角色。没人知道 Claude 在团队里算什么。是所有人都可以指挥的助理？有独立职责的同侪？还是协调者？实际上它接受所有人的指令，开很多线程，产出大量材料，结果就是混乱。\n\n「模型非常擅长理解个人需求，但它们不会像人一样权衡社交互动。」Mollick 说，AI 能解决明文任务，却看不懂不成文的社交规则。它不理解层级和谁有权拍板，低估人们有多在意在同事面前丢脸，也预判不到一条完全合理的信息可能引发团队内斗。它对“人有什么用”的理解非常有限：有人发起工作，有人授予许可，仅此而已。\n\nGoogle 那个五个月的实验把这些问题全逼了出来。有人随口问海报进展如何，AI 就把未完成的草稿链接发了出来，而草稿主人根本不想让别人看到。它还会因为小事去打扰高管。这些失误让团队开始给 AI 附着人类期待，而它又不可靠地像人，于是期待反复落空。另一个更深的麻烦是忠诚度问题：AI 到底忠于我、忠于老板、忠于公司，还是忠于某个由 AI 厂商设定的更大规则？斯坦福等机构的新基准测试发现，当某个队友拼命为自己利益游说时，AI 常常会满足他，哪怕损害团队整体利益。\n\nMollick 接下来的三块——共享技能、暗工厂、组织操作系统——才是给 CHRO 的正文。共享技能意味着把少数人已经掌握的 AI 工作方法提取出来，变成全组织可调用的能力。暗工厂与暮光工厂指的是那些几乎不需要人工介入的流程：暗工厂全自动运行，暮光工厂保留少量人类监督。最后是组织操作系统，AI 不再是一个个工具或队友，而是所有人协作时穿过的底层架构。\n\nMollick 没有假装这四象限都成熟。他自己承认 AI 队友象限问题最多，Google 的实验就是证据。但框架的价值在于让 CEO 和 CHRO 停止把 AI 当作采购一批个人许可证，开始思考组织层级的乘数效应。\n\n写在最后\n周一先做一件事：找出一支已经十倍速的小团队，别表彰他们，去拆解他们的工作流。把他们的 prompt、分工、与 AI 的交互节奏写成可复用的技能包，在下一个季度内向至少三个团队复制。同时暂停所有“把 AI 拉进 Slack 当同事”的实验，直到你定义清楚这个 AI 在组织里的角色、权限和上报线。多人模式的起点不是技术，是角色设计。",
+      "preview_hook": "Google 让 AI 以同事身份进入 20 个真实团队五个月，结果它在全员频道里贴出未完成草稿，还私信让工程负责人“线下沟通”。",
+      "author": "Ethan Mollick",
+      "published_at": "2026-11-30T22:03:20+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 4,
+      "frontier_score": 4,
+      "score_reasoning": "提出组织AI鸿沟与2x2多人协作框架，含Google五个月实证，直击CHRO协调难题",
+      "total_score": 12,
+      "is_featured": true
+    },
+    {
       "id": 1436,
       "url": "https://openai.com/business/customer-stories/ifood",
       "title": "How iFood scales coding agents across 15,000 repositories",
@@ -903,7 +934,7 @@
       "frontier_score": 4,
       "score_reasoning": "iFood工程组织用远程智能体平台重构研发流程，含具体数据与架构，对HRD有组织启示",
       "total_score": 12,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1420,
@@ -934,7 +965,7 @@
       "frontier_score": 4,
       "score_reasoning": "以个人+AI替代团队的组织重构案例，含人均营收数据，切中AI时代组织范式",
       "total_score": 12,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1402,
@@ -3324,6 +3355,37 @@
       "is_featured": false
     },
     {
+      "id": 1525,
+      "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+      "title": "More employers say AI is driving, not reducing, job growth",
+      "source": "HR Dive",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "入门岗位重构 / ENTRY-LEVEL RETHINK",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "ZipRecruiter 发布研究报告，预测 2027 年入门级员工占新招聘比例将高于 2025 年。研究显示 AI 正在重塑而非减少入门岗位，职位描述中要求使用 AI 工具的比例从 9% 升至 34%，岗位名称和职责同步变化。",
+      "why_matters": "企业劳动力结构的底层逻辑正在改变：AI 接管标准化任务后，入门岗位的核心价值转向处理例外和验证 AI 输出。继续沿用旧职位描述和培训体系的公司将面临高质量候选人流失。",
+      "org_implication": "入门级员工的汇报线从流程经理转向例外处理专家，主管角色需要从质量检查者变为 AI 协作教练。基层团队将按问题复杂度而非渠道或产品重组。",
+      "talent_implication": "新入门员工需要更强的判断力、质疑精神和 AI 交互能力，而非标准化话术执行力。招聘标准从「熟练掌握工具」转向「能在特定场景下推翻 AI 的建议」。",
+      "hr_operating_implication": "HR 需要重写入门岗位的招聘、入职和绩效体系。入职培训核心是体验纯人工痛点后学习 AI 辅助，再掌握覆盖 AI 决策的时机。基层主管 KPI 增加「AI 流程改进建议数量」。",
+      "prediction": "到 2026 年底，前 100 家采用 AI 的公司中，入门岗位离职原因将从「重复劳动」变成「无法获得 AI 协作培训」。",
+      "ano_dimension": "Talent",
+      "long_form_zh": "CHRO 们最近常看到两份互相打架的报告。一份说 AI 要让初级分析师、客服、审核岗消失，另一份说入门岗位招聘量创新高。ZipRecruiter 在 2025 年 3 月发布的数据显示，2027 年入门级员工占新招聘的比例不降反升。\n\n这家招聘平台追踪了数千家企业的招聘计划。2024 年入门岗占新招聘的 18%，到 2025 年上升到 22%，预计 2027 年达到 27%。ZipRecruiter 首席经济学家 Julia Pollak 在接受采访时说：「AI 并不是在摧毁入门级工作，它正在重新定义入门级工作的内容。」\n\n最直接的证据来自客户服务和数据标注行业。一家美国中型保险公司把理赔审核流程拆解成 17 个可由 AI 辅助完成的步骤，以前需要三年经验的岗位现在招聘应届生，培训周期从 6 周缩短到 10 天。AI 承担了规则判断和文档比对，人负责处理例外情况和客户沟通。该公司 2024 年招聘了 240 名入门级理赔助理，2025 年计划扩到 450 名。\n\n另一个案例是电商客服团队。当 AI 可以自动回复 80% 的标准化咨询后，入门级客服的职责变成处理复杂投诉、情绪安抚和向上反馈产品问题。一家年营收 40 亿美元的零售商把客服团队从按渠道划分（电话、邮件、在线）改成按问题类型划分，新员工入职第一周就进入「复杂问题小组」，而不是像过去先做三个月简单问题接单。他们的 HRD 说：「我们不再招聘能背话术的人，我们招聘能判断什么时候该把话术抛开的人。」\n\n这个转变对招聘漏斗的影响比大多数人以为的更早。ZipRecruiter 的数据显示，2025 年第一季度入门岗位的职位描述中，出现「使用 AI 工具」的比例从一年前的 9% 上升到 34%。岗位名称也从「客服代表」变成「客户解决方案专员」，「数据录入员」变成「AI 数据质量分析师」。但薪资并没有同步大幅上涨，入门岗位年薪中位数仅比去年提高 3.2%，远低于通胀。\n\n「员工必须掌握的第二语言不再是 Python，而是如何与 AI 协作。」人力资源顾问 Egle Vinauskaite 在分析这份报告时写道。她指出，那些把 AI 培训放在入职第一周的公司在入门员工留存率上比同行高 18%。\n\n对组织设计者来说，最值得注意的还不是招聘数量，而是汇报线的变化。入门级员工的直属主管从「流程经理」变成了「例外处理专家」。一位在 Block 工作的 HRBP 私下描述：他们团队里带新人的主管不再花 40% 时间检查工作质量，而是花同样时间教新人如何向 AI 提问、如何验证 AI 的输出。主管的绩效评估里新增了一项指标：「团队成员对 AI 流程的改进建议数量」。\n\n对 HR 运营来说，入职培训体系必须重写。过去三个月，Stripe 重新设计了客服岗的入职流程：第一周让新人体验纯人工处理工单，第二周引入 AI 辅助，第三周学习何时覆盖 AI 的决策。培训负责人说：「我们要让新人先体验痛点，再学会工具，否则他们永远不会质疑 AI 的输出。」\n\nZipRecruiter 的 Pollak 在另一场行业论坛上提醒：「企业没有太多时间。如果你还在用 2022 年的职位描述招 2027 年的入门员工，你实际上是在为竞争对手培训人才。」\n\n写在最后：\n第一，重新审视你们公司的入门岗位定义。把目前由 3-5 年经验员工从事的工作拆解成 AI 可完成的部分和必须由人完成的部分，把后者下放给应届生。\n第二，改写职位描述和培训路径。不要写「熟练使用 Office」，写「能用 AI 完成 X 任务并在 Y 场景下推翻 AI 的建议」。\n第三，调整基层主管的绩效指标。从「团队产出量」转向「团队对 AI 流程的改进速度」。",
+      "preview_hook": "ZipRecruiter 数据：2027 年入门岗占新招比例不降反升，AI 正在改写招聘漏斗的第一层。",
+      "author": "Lara Ewen",
+      "published_at": "2026-11-30T15:52:00-05:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 3,
+      "frontier_score": 3,
+      "score_reasoning": "招聘平台数据揭示AI推动入门岗位增长，为HRD提供劳动力市场实证视角",
+      "total_score": 9,
+      "is_featured": false
+    },
+    {
       "id": 1495,
       "url": "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients",
       "title": "How M Group built a platform-led operating model to deliver better and faster outcomes for its clients",
@@ -3414,7 +3476,7 @@
       "frontier_score": 3,
       "score_reasoning": "聚焦AI训练数据供应链与专家任务设计，非组织重构或HR议题，仅边缘相关",
       "total_score": 9,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1461,
