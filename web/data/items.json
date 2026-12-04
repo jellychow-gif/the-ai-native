@@ -1,10 +1,25 @@
 {
   "issue": {
-    "number": "10",
-    "date_iso": "2026-11-27",
-    "date_label": "Nov 27, 2026"
+    "number": "11",
+    "date_iso": "2026-12-04",
+    "date_label": "Dec 4, 2026"
   },
   "issues": [
+    {
+      "number": 11,
+      "date_iso": "2026-12-04",
+      "date_label": "Dec 4, 2026",
+      "frozen_at": "2026-12-04 08:13:22",
+      "item_count": 6,
+      "item_ids": [
+        1566,
+        1543,
+        1535,
+        1556,
+        1520,
+        1481
+      ]
+    },
     {
       "number": 10,
       "date_iso": "2026-11-27",
@@ -155,8 +170,8 @@
       ]
     }
   ],
-  "current_issue_number": 10,
-  "generated_at": "2026-12-04T06:42:27.531252+00:00",
+  "current_issue_number": 11,
+  "generated_at": "2026-12-04T08:13:22.369632+00:00",
   "min_score_threshold": 9,
   "item_count": 164,
   "featured_count": 6,
@@ -184,7 +199,7 @@
       "preview_hook": "SaaStr 的 10K 和 Muse 一个周末自建外呼工具，选了没听过的 Zapmail，还独立谈下一笔五位数赞助。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-02T20:01:18+00:00",
-      "issue_number": null,
+      "issue_number": 11,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 5,
@@ -215,7 +230,7 @@
       "preview_hook": "SaaStr 的 AI 销售 VP 10K 在得知 Salesforce API 按调用计费后，半天内把日调用从 3.5 万次砍到 3500 次，迁移 Marketo 十年数据只花了 14 美元。你 2027 的涨价模型，代理已经在拆了。",
       "author": "Jason Lemkin",
       "published_at": "2026-11-30T15:00:21+00:00",
-      "issue_number": null,
+      "issue_number": 11,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 5,
@@ -959,7 +974,7 @@
       "preview_hook": "Google 让 AI 以同事身份进入 20 个真实团队五个月，结果它在全员频道里贴出未完成草稿，还私信让工程负责人“线下沟通”。",
       "author": "Ethan Mollick",
       "published_at": "2026-11-30T22:03:20+00:00",
-      "issue_number": null,
+      "issue_number": 11,
       "perspective_score": 4,
       "practice_score": 4,
       "frontier_score": 4,
@@ -1765,7 +1780,7 @@
       "preview_hook": "Cursor 给 Slack 线程和会议里的 bot 分配真实任务：听懂一句话，转手派给云编码 agent，一个月合 1.1 万个 PR。",
       "author": "Latent.Space",
       "published_at": "2026-12-04T04:16:07+00:00",
-      "issue_number": null,
+      "issue_number": 11,
       "perspective_score": 3,
       "practice_score": 4,
       "frontier_score": 4,
@@ -1858,7 +1873,7 @@
       "preview_hook": "Leave a Nest CIO 的 dot 在演讲前夜发现第 37 页幻灯片数据过期，并自动给出替换文案。",
       "author": null,
       "published_at": "2026-12-02T20:00:00+00:00",
-      "issue_number": null,
+      "issue_number": 11,
       "perspective_score": 3,
       "practice_score": 4,
       "frontier_score": 4,
@@ -3563,7 +3578,7 @@
       "preview_hook": "麦肯锡调查发现九成公司已用AI，但只有极少数把投资变成利润增长。问题不在技术，在组织如何把AI塞进运营流程。",
       "author": null,
       "published_at": "2026-12-02T00:00:00",
-      "issue_number": null,
+      "issue_number": 11,
       "perspective_score": 4,
       "practice_score": 2,
       "frontier_score": 3,
