@@ -1,10 +1,28 @@
 {
   "issue": {
-    "number": "11",
-    "date_iso": "2026-12-04",
-    "date_label": "Dec 4, 2026"
+    "number": "12",
+    "date_iso": "2026-12-11",
+    "date_label": "Dec 11, 2026"
   },
   "issues": [
+    {
+      "number": 12,
+      "date_iso": "2026-12-11",
+      "date_label": "Dec 11, 2026",
+      "frozen_at": "2026-12-11 06:19:52",
+      "item_count": 9,
+      "item_ids": [
+        1679,
+        1651,
+        1654,
+        1622,
+        1613,
+        1605,
+        1601,
+        1587,
+        1681
+      ]
+    },
     {
       "number": 11,
       "date_iso": "2026-12-04",
@@ -170,8 +188,8 @@
       ]
     }
   ],
-  "current_issue_number": 11,
-  "generated_at": "2026-12-10T21:45:38.552128+00:00",
+  "current_issue_number": 12,
+  "generated_at": "2026-12-11T06:19:52.847532+00:00",
   "min_score_threshold": 9,
   "item_count": 188,
   "featured_count": 9,
@@ -199,7 +217,7 @@
       "preview_hook": "SaaStr 用 20+ 智能体跑了一年，发现它们选供应商比人快、走的时候不打招呼，而且很少回头。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-09T15:00:22+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 5,
@@ -323,7 +341,7 @@
       "preview_hook": "SaaStr 的入站智能体一年成本 12.5 万美元，每次会议 514 美元；HubSpot 按结果收费只要 10 美元。自己在 10K 身上砸了 1600 小时。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-09T20:21:17+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -354,7 +372,7 @@
       "preview_hook": "Metaview CTO 用 Claude Code 把一张没人懂的表格变成全公司可查的数据仓库，AI 采用率从 20% 干到 90%，Rook 内部代理已合入 1600 个 PR。",
       "author": "Claire Vo",
       "published_at": "2026-12-09T13:02:44+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -1098,7 +1116,7 @@
       "preview_hook": "Josh Bersin 用四类岗位框架回应 Dario Amodei 的失业论：只有例行工作在萎缩，超工作正在扩张。",
       "author": "joshbersin",
       "published_at": "2026-12-06T21:09:16+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 4,
       "frontier_score": 4,
@@ -1129,7 +1147,7 @@
       "preview_hook": "Serval 从不招产品经理，却让部署工程师直接对接客户、改写代码、签下 3 亿美元估值。",
       "author": "Lenny Rachitsky",
       "published_at": "2026-12-06T13:31:28+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 4,
       "frontier_score": 4,
@@ -1160,7 +1178,7 @@
       "preview_hook": "Ode 用四名工程师对标三十人外包团队，Claude Code 让小时计费模式提前终结",
       "author": "Basil Chatha",
       "published_at": "2026-12-04T19:48:56+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 4,
       "frontier_score": 4,
@@ -2065,7 +2083,7 @@
       "frontier_score": 4,
       "score_reasoning": "Sierra用Codex建内部AI平台，90%员工使用，含具体数据与角色重构，属组织AI化实践案例",
       "total_score": 11,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1566,
@@ -2096,7 +2114,7 @@
       "frontier_score": 4,
       "score_reasoning": "Cursor团队用AI bot嵌入Slack与会议重塑协作流程，含万级PR数据，属组织实践前沿",
       "total_score": 11,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1552,
@@ -2927,7 +2945,7 @@
       "preview_hook": "Elad Gil 断言资本与劳动力正在变得可互换：美元直接买 token，绕过招聘与培训。",
       "author": "Elad Gil",
       "published_at": "2026-12-04T19:42:46+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 2,
       "frontier_score": 4,
@@ -2989,13 +3007,13 @@
       "preview_hook": "麦肯锡把 AI 原生组织拆成五层：CEO 从仪表盘发令，MBB 型专家的判断力决定了模型能跑多远",
       "author": null,
       "published_at": "2026-12-07T00:00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 4,
       "practice_score": 2,
       "frontier_score": 4,
       "score_reasoning": "麦肯锡提出AI原生组织解剖框架，视角高但缺具体案例数据",
       "total_score": 10,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1613,
@@ -3020,13 +3038,13 @@
       "preview_hook": "为何AI工程没让公司变富？Swyx借用Goldratt约束理论，把当前瓶颈拆成四个可定位的边界。",
       "author": "swyx .ai",
       "published_at": "2026-12-06T21:52:58+00:00",
-      "issue_number": null,
+      "issue_number": 12,
       "perspective_score": 3,
       "practice_score": 3,
       "frontier_score": 4,
       "score_reasoning": "以约束理论重构AI工程瓶颈，含组织政策约束与吞吐洞察，对People团队有启发但非直接HR议题。",
       "total_score": 10,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1581,
