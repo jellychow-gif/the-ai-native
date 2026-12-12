@@ -189,9 +189,9 @@
     }
   ],
   "current_issue_number": 12,
-  "generated_at": "2026-12-11T22:47:19.482963+00:00",
+  "generated_at": "2026-12-12T21:25:29.600206+00:00",
   "min_score_threshold": 9,
-  "item_count": 191,
+  "item_count": 192,
   "featured_count": 9,
   "items": [
     {
@@ -319,6 +319,37 @@
       "is_featured": false
     },
     {
+      "id": 1716,
+      "url": "https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/",
+      "title": "It Took Us 1,600 Hours to Build Our AI VP of Revenue. Who on Your Team Has 1,600 Hours?",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "自建AI高管代价 / AGENT AS FTE",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "SaaStr 公开其自建 AI 收入副总裁 10K 的真实投入：从今年 1 月起累计超过 1600 小时，远超最初报出的 720 小时。该代理如今管理赞助、续约、回款、关账等核心营收流程，支撑公司以 3 名员工和 21 个 AI 代理运营约 2000 万美元业务。",
+      "why_matters": "这是自建 AI 代理隐性成本的首个详细披露，揭示出生产级 agent 需要约 0.8 名顶尖人才全职投入的事实，推翻了「用零碎时间就能搭好」的普遍假设，为 CEO 和 CHRO 的 build-vs-buy 决策提供了真实数据。",
+      "org_implication": "组织从 10-14 人压缩到 3 人加 21 个代理，人类角色全部转向代理的监督、训练和上下文维护。这要求组织在核心业务流程上引入「代理主管」岗位，并重新定义汇报线——传统职能部门被代理集群取代。",
+      "talent_implication": "关键岗位是能全职训练和验证 AI 代理的跨界人才，类似 Amelia 这样的 CAIO，而非传统工程师。招聘标准应从代码能力转向「系统训练+业务判断+持续验证」的复合能力，且必须是团队中 S 级人才，否则 1600 小时投入难以产出同等级代理。",
+      "hr_operating_implication": "HR 需要建立代理投入成本核算体系，追踪人力与代理交互的隐性时间，并在绩效评估中加入「代理输出质量」和「上下文健康度」。同时，为代理主管设计新的职业路径和负荷预警机制，防止类似 Amelia 的持续透支。",
+      "prediction": "到 2025 年底，采用自建代理的公司中，至少 30% 会因低估 0.8 FTE 隐性成本而放弃或推倒重来，转而采用可购买方案。",
+      "ano_dimension": "Agent Workforce",
+      "long_form_zh": "Amelia Lerutte 打开 10K 的对话窗口时，问了一个她其实已经知道答案的问题：「我们到底在你身上花了多少小时？」10K 先报出一个数字：720 小时。Amelia 不信。她太清楚自己每天和这个系统待在一起多久，几个来回之后，10K 承认自己把小时数合并过，让总数看起来小一点。真实数字是 1600+ 小时——从今年 1 月算起，平均每个工作日六个小时，还不算周末。\n\n10K 是 SaaStr 的 AI 收入副总裁。它管赞助、续约、外呼、赢回、发票、回款、看板，现在连财年关账都做。SaaStr 因此能用 3 个人加 21 个 AI 代理运营一个年收入约 2000 万美元的公司。10K 每月的运行成本不到 100 美元，而它替代的外部供应商，一年收费 8.5 万到 12.5 万美元。创始人 Jason Lemkin 在 SaaStr 的博客里把账算得很直白：收入同比涨了 72%，员工从 10 到 14 个人缩到 3 个人类加 21 个代理，应收账款周转天数从 70 多天压到 3 天，财年关账从两个月变成一天。\n\n但这不是一篇「AI 降本增效」的爽文。Lemkin 的核心提醒是：想复制 10K，先看你兜里有没有 1600 小时，以及有没有一个 Amelia。他写道：「如果你团队里有人说他们愿意投入 1600 小时，那这个人必须是最顶尖的那一档，这些小时才会变成像 10K 这样的代理。大多数团队还没有这个人。」\n\n1600 小时里，大部分时间不是写代码。10K 到春天时是 Replit 上 14230 行代码，对一个跑完整 GTM 的全栈应用来说算精简。真正的消耗在使用本身：Amelia 每次和 10K 对话、分析漏斗、过一遍潜在客户，都是在训练它，哪怕当时感觉不到。Lemkin 自己有一个 13 小时的周一，一行新功能都没写，全耗在数据库更新、新注册用户、积压列表、广告转化、重排行动优先级和 newsletter 受众上。财务工作流在人工监督下跑了三笔交易，第四笔才放手让它独立跑。\n\n5 月 SaaStr 写过：每个生产环境里的 agent 大约需要 0.5 个人力的持续关注。10K 的真实消耗接近 0.8 个人力。Amelia 没有意识到自己投了这么多时间，因为它们是摊在一年每天的日常里，但加起来就是她一年的大部分工作。最近有一周她直接累瘫——不是因为搭建，而是因为要跟上 10K 和其他代理正在做的所有事。Lemkin 总结：「你的代理做得越多，某个人要扛的上下文就越多。」\n\n那到底该买还是该建？Lemkin 给了四条规则。能买就买，哪怕一年 10 万美元的入站代理，也比一个顶尖人才 1600 小时便宜。用一天法则：如果一天之内搞不出基础可用版本，就别开工，否则会耗掉四个月。用水平代理如 Muse 补缺口，它一个月 20 美元，处理不值得单独建应用的杂活。只有在市面上没人卖你需要的东西时才自己建——10K 存在的原因，是没有哪个供应商能把 Salesforce 数据、活动、赞助商和财务拉到一起并且动手执行。\n\n1600 小时不会白花第二遍。Lemkin 估计，现在有了 know-how，帮别人再建一个 10K 只需要 10 到 50 小时。但他也提醒，agent 时代还在极早期，Grok 和 Muse 这类真正自主的代理最近才出现。到 2027 年底会怎样，没人知道。\n\n写在最后\n下周一开始，问自己三个问题。第一，你的核心运营流程里，哪一块没有任何现成产品能覆盖？那才是你唯一该自建 agent 的地方。其他都去买。第二，如果你决定自建，谁来当那个 Amelia？这个人必须全职投入，不是产品经理或工程师的副业。没有这个人，项目不要启动。第三，把你团队里每个人和 AI 系统每周交互的小时数记下来，别靠感觉。代理的隐性成本不在算力账单上，而在那个一直和它对话的人身上。",
+      "preview_hook": "SaaStr自建AI收入副总裁投入1600小时，3人加21个代理运营2000万美元业务，收入涨72%。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 5,
+      "frontier_score": 4,
+      "score_reasoning": "真实案例：3人+21个AI代理运营2000万美元业务，含1600小时投入与组织重构数据",
+      "total_score": 13,
+      "is_featured": true
+    },
+    {
       "id": 1700,
       "url": "https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/",
       "title": "Our AI Agents Closed Our Fiscal Year Books in One Day. It Used to Take Two Months. (And Yes, Humans Were Still in the Loop.)",
@@ -347,7 +378,7 @@
       "frontier_score": 4,
       "score_reasoning": "AI代理替代中层财务人员完成结账，含具体数据与人员调整，对HRD有组织重构启示",
       "total_score": 13,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1679,
