@@ -189,10 +189,10 @@
     }
   ],
   "current_issue_number": 12,
-  "generated_at": "2026-12-12T21:25:29.600206+00:00",
+  "generated_at": "2026-12-13T20:45:41.958675+00:00",
   "min_score_threshold": 9,
-  "item_count": 192,
-  "featured_count": 9,
+  "item_count": 193,
+  "featured_count": 8,
   "items": [
     {
       "id": 1651,
@@ -1215,7 +1215,7 @@
       "frontier_score": 4,
       "score_reasoning": "FDE岗位400%增长，Serval无PM的部署工程师组织案例，对HRD有直接组织设计参考价值",
       "total_score": 12,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1587,
@@ -2083,6 +2083,37 @@
       "frontier_score": 4,
       "score_reasoning": "Sendbird CEO的AI采纳框架:游戏化内部市场、Token治理、AI人才识别,直接重塑组织运作模式",
       "total_score": 12,
+      "is_featured": false
+    },
+    {
+      "id": 1724,
+      "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/",
+      "title": "Jason’s Takes on This Week’s 20VC: Painless Model Swaps, Flat Renewals, and the 5% Who Build the Agents",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "组织范式重构 / AGENT WORKFORCE",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "SaaStr 创始人 Jason Lemkin 在 20VC 对谈后发布长文，分享他运行代理与投资中的观察：模型切换成本趋零、续约增速被第二供应商侵蚀、Snowflake 用 19 人实现增长跃升，并给出 2027 年组织与招聘的实操建议。",
+      "why_matters": "Jason 的观察指向一个结构性转变：软件公司的价值从独占模型转向运营效率和组织能力。收入增长不再依赖堆人头，而取决于识别并赋能能构建 Agent 的关键少数，以及在多供应商环境下维持单位经济。",
+      "org_implication": "组织设计从「金字塔加厚」转向「5% 核心团队 + 95% 核心业务维持」。Snowflake 显示增长与人数显著脱钩，管理者必须放弃通过增加中间层来推动增长，转而授权小而精的 Agent 构建团队。",
+      "talent_implication": "最稀缺的人才是能独立构建高影响力 Agent 的工程师或产品通才，而非传统职能专家。识别并支付溢价给这 5%，同时要求其余岗位证明在人数不增的前提下维持业务。招聘审批需加入「Snowflake 测试」。",
+      "hr_operating_implication": "HR 的角色从招聘规模和人才梯队管理，转向识别和选拔核心构建者。绩效管理需区分「构建 Agent 的人」与「运营现有业务的人」，前者看业务指标贡献，后者看稳定与效率。续约和薪酬策略需反映 5% 的关键人才价值。",
+      "prediction": "到 2027 年，SaaS 公司人均收入将普遍提升 30% 以上，大量中度复杂度的岗位被 Agent 替代，同时企业内部出现专职的 Agent 构建与评估团队。",
+      "ano_dimension": "Agent Workforce",
+      "long_form_zh": "Jason Lemkin 坐在 SaaStr 的办公室里，刚刚把生产环境的 Agent 从旧的模型换到了 Gemini 的 Neon。他没有专门的评估团队，三个人的公司管着二十多个 Agent，一个下午就完成了迁移。他用了整整一周，只感觉到一些「性格上的差异」，没有任何功能回退。这是他第一次做模型切换而没有净损失。\n\n这件事的真正含义不在技术，而在组织。如果一家只有三个人的公司可以一个下午换掉底层模型，那么你的客户也可以在他们的评估通过的那一天，用一个更便宜的模型把你换掉。Jason 在 SaaStr 的播客和后续的文章里反复强调：过去 SaaS 时代，企业选型后两三年内不会更换；现在 Agent 只要通过评估，切换成本趋近于零。\n\n「假设你的客户会在模型通过他们评估的当天转向更便宜的替代品。如果你的产品本质上只是底层模型的包装，那么被换掉的就是你。」\n\n这一判断直接改变了他对续约和收入的建模方式。他在多个董事会上看到同样的数据：Logo 留存率看起来健康，但净收入留存率低于计划。原因不是客户流失，而是客户批准了第二家供应商。一旦一个品类里有两家被批准的工具，企业内部的 Agent 会把每个任务发给当下表现更好的那家。合同照续，用量下降。\n\nJason 给创始人的建议近乎残酷：按照 18 个月内会出现第二家获批供应商来建模。如果你的商业计划只有在你是唯一获批工具时才成立，现在就推倒重来。他举了 Code Rabbit 和 Devin 的例子——表面上一个按席位加用量收费，一个按 PR 收费，定位不同，但实际工作重叠。一份 2.5 亿美元的合同不会长到 5 亿，它会在 2.4 亿续约，因为对手拿走了 20% 的工作量。\n\n组织设计上，Snowflake 的数据是他最常引用的证据。产品收入增速在四个季度里从 29% 提到 45%，同期净增员工约 19 人。Cloudflare 更早做了类似的事。AI 会创造更多工程岗位，但可能不需要更多 IT、云、或中间管理层的人。\n\n「在批准 2027 年的招聘计划之前，先问你的团队：Snowflake 没加人也能加速，你们为什么需要更多人？」\n\nJason 对组织里谁能真正推动 Agent 转型的看法非常直接：老牌公司里，可能只有 5% 的人有能力构建出真正改变业务指标 Agent。他的操作建议是——给这 5% 的人高薪，把他们放在同一个房间里，给他们预算和授权，然后让其余 95% 的人专注维持核心业务运转。他认为 HubSpot 要求回办公室的部分原因就在于此；而从 Dharmesh 公开构建的进度看，过去 60 天他们的节奏明显加快。\n\n对于在位公司，2027 年是一个清算点。每个在 AI 之前成立的公司都希望客户从 200 美元一个席位涨到 210 美元，再为每次 Agent 预订会议或点击按钮额外付 10 美元，最终到 250 或 280 美元。但 2027 年我们会知道这些 Agent 是否真的创造了足够价值来支撑涨价。AI 原生公司没有这个问题，因为 Agent 本身就是产品。Jason 甚至为 Salesforce 停止单独披露 Agentforce ARR 感到高兴——GAAP 增长才是真正重要的指标。\n\n他个人的工具选择也给出了信号。他全天使用 Muse，不是因为它模型最强，而是因为它记得他所有的项目。Claude 和 ChatGPT 在对话压缩后就忘了。Muse 昨天刚帮他在浏览器里对一个即将发布的应用做了详细的功能 QA。\n\n「对大多数消费者来说，记忆加上浏览器加上一点自主性，打败一个稍微聪明一点的模型。」\n\n写在最后\n\n周一回到公司，做三件事。第一，把净收入留存率的模型改成 18 个月内出现第二家获批供应商的假设，重新看计划是否成立。第二，列出你团队里那 5% 能构建有效 Agent 的人——今天就把他们放进同一个房间，给预算和决策权；其余人负责维持核心业务。第三，在你的目标候选公司里，把「Snowflake 测试」写进招聘审批流程：任何新增岗位都必须回答——在 Snowflake 用 19 人把增速提高 16 个百分点的世界里，你增量的人头贡献是什么。",
+      "preview_hook": "Snowflake 用 19 个新增岗位把增速从 29% 拉到 45%，Jason 说：批准 2027 招聘计划前，先问你的团队为什么需要更多人。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-13T17:00:51+00:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 4,
+      "frontier_score": 4,
+      "score_reasoning": "从SaaS运营者视角谈AI代理对组织与招聘的影响，含Snowflake等具体数据案例",
+      "total_score": 11,
       "is_featured": false
     },
     {
