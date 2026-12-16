@@ -189,9 +189,9 @@
     }
   ],
   "current_issue_number": 12,
-  "generated_at": "2026-12-16T01:50:48.351723+00:00",
+  "generated_at": "2026-12-16T16:36:31.002496+00:00",
   "min_score_threshold": 9,
-  "item_count": 200,
+  "item_count": 202,
   "featured_count": 8,
   "items": [
     {
@@ -223,7 +223,7 @@
       "frontier_score": 5,
       "score_reasoning": "SaaStr用20+智能体实战揭示AI客户流失新规律，重塑B2B留存与组织认知",
       "total_score": 14,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1543,
@@ -319,6 +319,37 @@
       "is_featured": false
     },
     {
+      "id": 1783,
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "title": "How teams across MIXI build software with Codex",
+      "source": "OpenAI",
+      "source_type": "rss",
+      "section": "Organization",
+      "hr_module": null,
+      "sub_tag": "小团队代码自治 / CODEX AS COLLEAGUE",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "MIXI 在 2025 年 3 月全员引入 ChatGPT Enterprise，2026 年春起推广 Codex。QA 团队用 MCP 让 Codex 在真机上运行游戏测试，法务、HR 等非工程部门自行开发生产力工具。公司组建 4-6 人的 Small Pods，用 Codex 开发新服务，周期从 18 个月压缩至数月。公司报告 AI 辅助了至少 80% 的编码工作。",
+      "why_matters": "Codex 将软件开发能力从工程部门扩散到整个组织，打破「写代码才能造工具」的门槛。MIXI 的案例显示，AI 同事化能同时提升测试效率和业务创新速度，并将构建成本压缩一个数量级。",
+      "org_implication": "从按职能分工转向 Small Pods 结构：4-6 人跨职能团队直接面向新服务，用 Codex 承担代码和测试，决策链缩短。释放出的时间用于测试更多想法，而非压缩人力。",
+      "talent_implication": "「不会写代码」不再是业务员工造工具的门槛。AI 大使成为新角色，负责分享 skills 与经验。核心能力从编程转向需求判断、产品运营和跨职能协作。",
+      "hr_operating_implication": "HR 需要设计 AI 使用权限和安全审查流程，支持部门汇报 ROI 与周期。设立 AI 大使角色，组织 skills 共享工作坊。预算需覆盖价值不确定的探索性项目，并为高产出团队提升用量上限。",
+      "prediction": "到 2027 年，会有更多公司把新服务交付周期目标从 18 个月改为 3 个月，非工程背景员工主导的项目上线数量翻倍。",
+      "ano_dimension": "Operating System",
+      "long_form_zh": "MIXI 总裁办公室的一个员工打开 Codex，把 Romi 机器人和温度传感器连了起来。他从未写过代码。一周后，系统在横滨的养老院开始测试，房间里变热时，Romi 会开口提醒老人开空调。\n\n这个员工来自业务侧，不是工程部。他跟着 Codex 的引导设计了系统架构，写完软件，去秋叶原买了零件，自己组装了红外接收器。「看到没有开发经验的人找到零件、拼起来、和外部伙伴跑测试，我真的很惊讶。」MIXI 首席 AI 官村瀬龍馬说。\n\n这一幕发生在 2026 年春天。MIXI 在 2025 年 3 月全员铺开 ChatGPT Enterprise，2026 年春天 Codex 开始快速渗透。村瀬说，Codex 改变了员工和 AI 合作的方式。\n\n「Codex 嵌入了我们的工作方式，就像一位同事。」他说。它能调用团队的对话记录，甚至参考那些失败的尝试。Murase 的描述是：「以前我们主要用 ChatGPT 提问。有了 Codex，AI 变成了可以一起造东西的伙伴。」\n\n这不再是工具升级，而是组织能力的重新分配。MIXI 的 QA 团队用 MCP 把 Codex 连到真实的 Android 和 iOS 设备上，Codex 读屏、玩游戏、找 bug。一开始它常卡在不知道点哪里，现在能执行预期动作了，团队正在探索多设备并行测试。\n\n「AI 卡住的地方，常常就是那些不常玩游戏的人会卡住的地方。」村瀬说。测试员过去被手工回归挤满时间，没空想怎么让玩家体验更好。现在 Codex 接走例行检查，测试员能把精力转到那些卡点上。\n\n不止 QA。法务、HR、知识产权部门的人都在为自己造工具，并跨部门共享。MIXI 在发布流程里加进了安全和法务审查：每个部门每月向 AI 推进委员会汇报 ROI 和 idea 从提出到上线的周期。有结果的团队获得更高用量上限，公司还留了预算去试那些价值尚不明朗的想法。\n\n每个部门有 AI 大使，负责分享经验。工作坊里，团队交换可复用的指令集——称为 skills——指导 AI 完成特定任务。\n\n数据层面，MIXI 报告 AI 辅助了至少 80% 的编码工作（截至 2026 年 10 月）。这就是为什么他们敢把新服务的开发从 18 个月压到几个月。\n\n组织架构也在变。MIXI 组建了「Small Pods」：4 到 6 人一组，包含工程师和设计师，用 Codex 生成代码和跑测试。决策链路很短，一个 pod 能在几个月内测试一个新服务。同样的流程过去要 18 个月。「最难的不是造出来，而是年复一年让它变好。」村瀬说。Monster Strike 活了 13 年，靠的是做它的人真的爱这个游戏。\n\n当 AI 把「造出来」的成本打到地板，组织的瓶颈转移到判断力和长期运营。村瀬的判断很直接：将来任何人都能创造服务，最难的部分是让它持续变好。\n\n写在最后\n\n别再按「会不会写代码」来分派任务。MIXI 的做法是把 AI 当成同事，而不是管道。第一步，给法务和 HR 开 Codex 权限，让他们先做自己的小工具；第二步，每个部门派一名 AI 大使，每周分享一条可复用的 skill；第三步，把发布流程里嵌进安全和法务审查，让速度不减，风险可控。最关键的是，把团队的周期目标从「18 个月交付一个服务」改成「3 个月测试一个想法」。这个目标一旦改了，组织设计会自己跟上。",
+      "preview_hook": "MIXI 首席AI官村瀬说：Codex 像同事一样参与协作。QA 用它跑真机，HR、法务自己写工具，小团队从18个月缩到数月。",
+      "author": null,
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 5,
+      "frontier_score": 4,
+      "score_reasoning": "MIXI全员用Codex重构QA、法务、小团队制，18个月缩至数月，含具体数据与组织机制",
+      "total_score": 13,
+      "is_featured": true
+    },
+    {
       "id": 1740,
       "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
       "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
@@ -409,7 +440,7 @@
       "frontier_score": 4,
       "score_reasoning": "AI代理替代中层财务人员完成结账，含具体数据与人员调整，对HRD有组织重构启示",
       "total_score": 13,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1679,
@@ -471,7 +502,7 @@
       "frontier_score": 4,
       "score_reasoning": "Metaview用Claude Code将表格转为可查询数据仓库，AI采用率从20%升至90%，含Rook内部代理3500次会话、1600个PR等具体数据，是组织AI转型的实操案例。",
       "total_score": 13,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1625,
@@ -4287,6 +4318,37 @@
       "is_featured": false
     },
     {
+      "id": 1785,
+      "url": "https://joshbersin.com/2026/12/every-ai-agent-needs-a-brain/",
+      "title": "Every AI Agent Needs A Brain.",
+      "source": "Josh Bersin",
+      "source_type": "rss",
+      "section": "HR",
+      "hr_module": "组织设计",
+      "sub_tag": "智能体治理中枢 / AGENTIC BRAIN",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "Josh Bersin 援引 EY 最新调研指出，99% 的企业 AI 智能体犯过重大错误，但仅 6% 公司有智能体控制链。他推出 Galileo Inside，作为 HR 智能体的可信知识底座，已与 Copilot、Workday、HiBob、Claude 等集成。",
+      "why_matters": "AI 智能体开始做实质业务决策，但错误率与置信度严重脱节。组织需要一个“大脑”来保证代理的准确性、时效性和可追溯性，否则规模化部署将放大错误。",
+      "org_implication": "智能体治理成为新的组织设计单元。需要为每个代理定义知识领土、升级机制和审计路径，并建立跨职能的“智能体控制链”。",
+      "talent_implication": "HR 需要招募或培养“AI 代理治理工程师”和“人机协作教练”，能够配置知识底座、监控代理行为、仲裁代理与人之间的冲突。",
+      "hr_operating_implication": "HR 运营模式从“服务员工”变为“服务员工+代理”。招聘、绩效、薪酬等 HR 系统必须嵌入可信知识层，HRBP 要掌握代理审计和错误预算管理。",
+      "prediction": "到 2026 年，超过 60% 的 2000 人以上企业会建立专门的 AI 代理治理委员会，并设置“代理可靠性官”岗位。",
+      "ano_dimension": "Agent Workforce",
+      "long_form_zh": "Josh Bersin 打开 EY 刚发布的报告，屏幕上跳出一组数字：99% 的企业 AI 智能体都出过重大错误或险些酿成事故。而在这 1750 家被调查的公司里，只有 6% 建立了所谓“智能体控制链”。换句话说，AI 的部署速度远远跑在了 AI 可信度的前面。\n\nBersin 在 HR 领域深耕 30 年，他见过太多技术浪潮冲刷人力资源部门，但这一波不一样。智能体不再只是工具，它们开始做决策：筛选候选人、给员工做绩效辅导、评估技能差距、甚至批准调薪请求。EY 的调研显示，41% 的组织已经在用智能体做出实质性业务决策，83% 用它们做知识检索和文档准备。Bersin 手里有一份 89 个大型企业智能体落地清单，其中 66 个已经跨职能部门运行，销售和客服是最热门的场景。\n\n但问题恰恰出在这里。Bersin 算了一笔账：如果一个 AI 代理的可靠率是 95%，意味着每 20 次查询就有一次是错的。如果这个代理每天处理 5000 次查询——这是 Galileo 平台自己跑出来的真实数字——那么你的公司每天就会产生 250 个潜在错误。这些错误可能是一个错误的调薪建议、一次不准确的面试评估、或者一个误导性的组织架构方案。\n\nBersin 的结论很直接：每个智能体都需要一个大脑。而这个大脑必须由可信、及时、准确的信息来训练和驱动。这正是他推出 Galileo Inside 的逻辑起点。Galileo 不是又一个聊天机器人，而是一个知识底座，它把 Bersin 过去 30 年积累的领导力研究、技能模型、薪酬基准和 2000 多个企业案例，做成可以被各种智能体调用的“智能层”。\n\n在微软 Copilot、Claude、ChatGPT 或 Gemini 里接入 Galileo，经理可以直接问“我该怎么给 Joe 做绩效改进计划？”或者“我们公司的领导力模型跟行业标杆比有没有过时？”而 HR 系统里的智能体——比如 Workday 或 HiBob——接入 Galileo 后，就能结合公司实时的人事数据，给出更精准的答案。Bersin 特别提到一个叫 Galileo for Managers 的“人格化”层，它会把复杂的 HR 术语翻译成经理听得懂的管理语言，不会甩出一堆 OKR 和反馈模型的概念。\n\n「AI 的采纳速度远远超过了 AI 的置信度。你部署得越快，风险敞口越大，除非你有一个控制层。」这是 EY 报告里最让 Bersin 共鸣的一句话，也是他整篇文章的支点。他把智能体比作古罗马军团的边境驻军：没有来自罗马的指令和补给线，驻军就会自行其是，最终要么溃败，要么叛变。企业里的 AI 智能体如果只靠模型本身的训练数据，而不接入企业特定的知识、政策和研究，它们就会做出看似合理实则错误的决策。\n\n「如果你不给智能体一个大脑，你就是在雇一群没有入职培训、没有绩效标准、没有合规约束的员工。」Bersin 的意思是，HR 必须像管理数字员工一样管理 AI 代理。这不再是 IT 部门的事，而是 CHRO 的核心议程。你需要为每个智能体定义角色边界、可信信息源、升级机制和审计路径。Galileo 的做法是把所有的答案都带回来源和案例，这样每一个建议都可以追溯到具体的研究或企业实践。\n\n写在最后\n下周一开始，别再把 AI 智能体当工具看。给每个部署的代理做三件事：第一，明确它的“知识领土”——哪些问题它可以回答，哪些必须升级给人；第二，接上一个可信的大脑——不管是 Galileo 这样的外部研究底座，还是你们内部的政策库和案例库；第三，建立错误预算和审计日志——每周抽 20 条代理的回答，人工复核，把错误率从“感觉不对”变成“有数字可查”。EY 的数据已经告诉你了：99% 的代理会犯重大错误。你需要的是控制链，不是更多的代理。",
+      "preview_hook": "EY 数据：99% 的 AI 代理犯过重大错误，但只有 6% 的公司有智能体控制链。Bersin 的答案是给每个代理装一个“大脑”——Galileo。",
+      "author": "joshbersin",
+      "published_at": "2026-12-16T14:15:46+00:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 3,
+      "frontier_score": 3,
+      "score_reasoning": "HR智能体知识底座与治理，含EY数据与多厂商集成，但本质为厂商产品推广",
+      "total_score": 9,
+      "is_featured": true
+    },
+    {
       "id": 1764,
       "url": "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/",
       "title": "SaaS May Be “Dead”. But B2B Software Is On Fire.",
@@ -4346,7 +4408,7 @@
       "frontier_score": 3,
       "score_reasoning": "工程团队AI代码审查实践，非组织/HR议题，仅边缘相关",
       "total_score": 9,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1751,
