@@ -1,10 +1,27 @@
 {
   "issue": {
-    "number": "12",
-    "date_iso": "2026-12-11",
-    "date_label": "Dec 11, 2026"
+    "number": "13",
+    "date_iso": "2026-12-18",
+    "date_label": "Dec 18, 2026"
   },
   "issues": [
+    {
+      "number": 13,
+      "date_iso": "2026-12-18",
+      "date_label": "Dec 18, 2026",
+      "frozen_at": "2026-12-17 18:10:29",
+      "item_count": 8,
+      "item_ids": [
+        1792,
+        1795,
+        1785,
+        1758,
+        1740,
+        1783,
+        1716,
+        1706
+      ]
+    },
     {
       "number": 12,
       "date_iso": "2026-12-11",
@@ -188,8 +205,8 @@
       ]
     }
   ],
-  "current_issue_number": 12,
-  "generated_at": "2026-12-17T12:13:17.189517+00:00",
+  "current_issue_number": 13,
+  "generated_at": "2026-12-17T18:10:29.724298+00:00",
   "min_score_threshold": 9,
   "item_count": 205,
   "featured_count": 8,
@@ -341,7 +358,7 @@
       "preview_hook": "SaaStr 用 3 个人加 20 个智能体跑完全部采购：Exa、Render、Resend 从注册到付费只花几分钟，年费合同被智能体直接跳过。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-16T15:00:07+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -372,7 +389,7 @@
       "preview_hook": "MIXI 首席AI官村瀬说：Codex 像同事一样参与协作。QA 用它跑真机，HR、法务自己写工具，小团队从18个月缩到数月。",
       "author": null,
       "published_at": "2026-12-14T00:00:00+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -403,7 +420,7 @@
       "preview_hook": "Metaview 用一张 spreadsheet 起步，不到一年把周活 AI 采纳率从 20% 拉到 88%，靠的不是培训，是让财务团队自己写 Claude Code。",
       "author": "Lenny Rachitsky",
       "published_at": "2026-12-14T16:01:57+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -434,7 +451,7 @@
       "preview_hook": "SaaStr自建AI收入副总裁投入1600小时，3人加21个代理运营2000万美元业务，收入涨72%。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-12T15:00:00+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -1240,7 +1257,7 @@
       "preview_hook": "前沿企业人均AI输出token是普通企业的8.1倍，Asana用4个Codex代理两周完成五年迁移，BNY法务审查缩短75%。",
       "author": null,
       "published_at": "2026-12-15T06:00:00+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 4,
       "practice_score": 4,
       "frontier_score": 4,
@@ -2294,7 +2311,7 @@
       "preview_hook": "Lovable CTO 复盘：第一版多智能体系统让产品体验更差，团队被迫回退到单智能体架构。",
       "author": "Latent.Space",
       "published_at": "2026-12-10T21:51:50+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 3,
       "practice_score": 4,
       "frontier_score": 4,
@@ -3224,7 +3241,7 @@
       "preview_hook": "PerfectTed 设 AI 负责人，让员工把岗位从任务清单改成待解问题清单，84,000 次 ChatGPT 交互撑起 90 人公司的美国扩张。",
       "author": null,
       "published_at": "2026-12-17T00:00:00+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 3,
       "practice_score": 4,
       "frontier_score": 3,
@@ -4433,7 +4450,7 @@
       "preview_hook": "EY 数据：99% 的 AI 代理犯过重大错误，但只有 6% 的公司有智能体控制链。Bersin 的答案是给每个代理装一个“大脑”——Galileo。",
       "author": "joshbersin",
       "published_at": "2026-12-16T14:15:46+00:00",
-      "issue_number": null,
+      "issue_number": 13,
       "perspective_score": 3,
       "practice_score": 3,
       "frontier_score": 3,
