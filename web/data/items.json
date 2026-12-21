@@ -206,9 +206,9 @@
     }
   ],
   "current_issue_number": 13,
-  "generated_at": "2026-12-20T11:31:21.454370+00:00",
+  "generated_at": "2026-12-21T13:58:47.014178+00:00",
   "min_score_threshold": 9,
-  "item_count": 210,
+  "item_count": 212,
   "featured_count": 8,
   "items": [
     {
@@ -426,7 +426,7 @@
       "frontier_score": 4,
       "score_reasoning": "MIXI全员用Codex重构QA、法务、小团队制，18个月缩至数月，含具体数据与组织机制",
       "total_score": 13,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1740,
@@ -2258,6 +2258,37 @@
       "is_featured": false
     },
     {
+      "id": 1862,
+      "url": "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/",
+      "title": "Your Biggest 2027 Competitor May Be Your Customer’s Own Agent",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "自建代理蚕食 / CUSTOMER AGENTS AS COMPETITORS",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "SaaStr 创始人 Jason Lemkin 揭露自己公司购买的 AI agent 在六个月内用量从 100% 跌至 10%，被内部自建 agent 10K 逐块接管。CSM 毫无察觉还来 upsell。",
+      "why_matters": "AI 产品流失模式根本有别于传统 SaaS：客户自建 agent 正在成为最强劲的竞争对手。用量数据是流失预警的唯一可靠信号，AI 厂商必须建立实时监控和挽救机制。",
+      "org_implication": "客户成功必须升级为 AI 驱动的智能战斗室，日频监控账户用量，按降幅触发层级响应。禁止对下滑账户提供 upsell，主动重谈合同、重新定位产品以对抗客户自建替代。",
+      "talent_implication": "VP 或创始人在用量下滑 30%–40% 时直接下场对话，PM/工程负责人需要出席挽救会议。新增专职角色：产品或 CS 工程师负责编写和调优用量监测 agent。",
+      "hr_operating_implication": "CS 团队的 KPI 从续约率扩展至用量曲线健康度。月度或季度续约节奏过慢，需要缩短至月度；将客户自建 agent 的竞争纳入 CS 培训，而非仅横向竞品。",
+      "prediction": "到 2027 年，超过 30% 的 AI 厂商流失归因将指向客户自建 agent，厂商 CS 团队将引入用量监测 agent 作为标配。",
+      "ano_dimension": "Operating System",
+      "long_form_zh": "Jason Lemkin 的 CSM 在几天前发来一条消息，询问是否要购买更多用量。他盯着那个提示框，想起六个月前刚买下这个 AI agent 时的场景：一个融资充裕的厂商，产品不错，部署后立刻成了堆栈里的核心。今天，它的用量只剩当时的 10%。半年来没有一次对话是用量预警，没有一个电话问「发生了什么」，只有模板化 upsell。\n\n这不是一个孤立事件。SaaStr 靠 3 个人和 20 多个 AI agent 运营，其中一个叫 10K 的自建 agent，在过去半年里逐块接走了那个供应商 agent 的工作。没有开过替换会议，没有炒掉任何人的决定。10K 能在现有系统里跑通每个工作流，带着全局上下文，于是工作一块一块地迁移过去。等到 10K 干完大部分活儿，那个付费 agent 只剩边缘场景。Lemkin 写道：「客户很少在一个会议里把厂商踢出去。用量一个工作流一个工作流地流失，直到产品变成一个没人打开的标签页。」\n\n这个厂商手里有所有数据。他们知道每周有多少对话流过自己的 agent，眼睁睁看着用量从 100% 跌到 10%，历时两个季度，毫无动作。EchoSign 时代 Lemkin 就在死盯用量，那是十五年前，工具粗糙得多。今天一个 agent 就能做到：盯着每个账户的每日用量，标记每周的断崖下跌，拉出账户历史，写出可能原因，当天推到人面前。一个 AI 公司自己不用这个能力盯客户，是最简单的讽刺。\n\n六个月在产品世界里意味着什么？模型在变强，客户自建 agent 在变强，品类里的其他厂商在变强。如果一个产品以同样的速度进化，10K 可能根本接不走那些工作流，或者厂商能留住高难度部分。但事实是，他们今天用的产品和六个月前买到的差不多。Lemkin 的总结直接：「在经典 B2B 里，产品停滞六个月只丢一点位置。在 B2B 加 AI 里，停滞六个月就可能被替换——有时候是被客户自己造的东西替换掉。」\n\n用量跌到 10% 时，续约决定其实已经做完了。客户离发分手邮件只差一步。CSM 却把他当健康账户来聊增长。这通电话浪费了时间，还确认了厂商没人真正在意，离开反而更容易。Lemkin 给出的处方算不上复杂，但足够打脸大部分 AI 创业公司：用量开始下跌的第二周就应有资深的人打电话，开口先报数据——「你的用量自五月起跌了 90%，我们猜是因为 X，对吗？」然后问一句最重要的话：是什么替代了我们？在他们这个案例里，答案是客户自己的 agent。\n\n如果 Lemkin 经营这家厂商，他会干几件不花什么时间的事：用量下跌 30% 到 40% 且持续下滑时，VP 或创始人亲自上，而不是 CSM 发邮件；让 PM 和工程负责人上场，讲清楚过去发了什么、下个月发什么、愿意为赢回被夺走的工作流建什么；不等客户开口就主动重谈合同，把订阅量砍到与实际用量匹配，或者把产品重新定位到客户 agent 还不擅长的难活上。主动少收钱比任何季度业务回顾都更能赢得信任。\n\n他给所有 AI 厂商列出了 2027 年规划前必须做的事：每天盯全账户用量的 agent，周环比和月环比趋势，不是每季度更新一次的健康分；硬性下降触发器，30 天跌 30% 报给 account owner，跌 50% 报给高管，跌 75% 且继续下滑就启动全员抢救；系统层面禁止对下滑账户做任何 upsell 序列；每个流失账户记录一个「什么替代了我们」字段——在 2027 年，答案会越来越多地填上「客户自己的 agent」；续约心态改短，客户几周就能造一个替代品，那么月度和季度就是新的年度。\n\n写在最后：把 CS 从电话清单改成战斗室。AI 厂商唯一的护城河是进化速度比客户自建快。部署一个用量监测 agent 在自己的客户数据上，这本身就是产品能力展示。下一通打给客户的电话，别问「要不要加购」，先问「什么在替代我们」。",
+      "preview_hook": "客户在六个月内用量从100%跌到10%，CSM 浑然不知还来 upsell——AI 产品的流失不是一个会议，而是一个工作流一个工作流地被客户自建 agent 接管。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-20T15:00:10+00:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 4,
+      "frontier_score": 4,
+      "score_reasoning": "AI产品客户自建agent蚕食用量，提出CS/续约机制重构，实践锚点具体",
+      "total_score": 11,
+      "is_featured": false
+    },
+    {
       "id": 1841,
       "url": "https://latent.space/p/atlassian/",
       "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
@@ -3340,7 +3371,7 @@
       "frontier_score": 4,
       "score_reasoning": "工程组织AI化趋势综述，含Ramp/Uber等具体数据，但偏技术执行层而非组织变革",
       "total_score": 10,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1792,
@@ -4518,6 +4549,37 @@
       "frontier_score": 3,
       "score_reasoning": "Nadella战略框架高度,但案例深度不足,需完整playbook验证",
       "total_score": 10,
+      "is_featured": false
+    },
+    {
+      "id": 1861,
+      "url": "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team/",
+      "title": "Jason’s Takes on This Week’s 20VC: Catching Up by Q3 Is Too Late, Agents Already Picked Their Tools, and What 0% Growth Does to a Team",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "组织能力退化 / TALENT DECAY AT 0% GROWTH",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "Jason Lemkin 在 20VC 播客中指出，0% 增长的公司会逐渐充满只求稳定的员工，而真正的建造者会离开。他以 Adobe 为例，批评其团队速度太慢，并建议 CEO 检查最近招聘动机和 AI 销售工具的实际效果。",
+      "why_matters": "停滞期的人才结构退化是隐藏的组织债务。当公司终于有了新产品，却没有能执行它的团队。这个逻辑对任何经历过增长放缓的 SaaS 或科技公司都成立。",
+      "org_implication": "组织需要在增长停滞之前就阻止「稳定型」员工的流入。领导层应监控招聘动机分布，并在产品路线图之外，把人才结构当作独立的增长变量来管理。",
+      "talent_implication": "招聘标准要从「能保住现有收入」转向「能建造新事物」。停止奖励只守住基数的人，改为奖励那些在不确定中开拓新赛道的人。",
+      "hr_operating_implication": "HR 需要建立「招聘动机」追踪机制，并定期审计 AI 工具对核心销售指标的影响。如果工具没有提升赢单率或人均收入，HR 应推动预算转向能独立完成任务的 agent。",
+      "prediction": "未来 12 个月，至少一家大型 SaaS 公司会公开承认其增长停滞的根因是人才结构问题，并启动大规模组织重组而非单纯的产品调整。",
+      "ano_dimension": "Talent",
+      "long_form_zh": "Jason Lemkin 在最新一期 20VC 里讲了一个销售的故事。他雇过最好的销售之一来自黄页公司。这个人的工作是让他的片区萎缩幅度不超过每年 20%。有一年片区萎缩了 18%，他拿到了团队里最高的奖金。\n\n「他学会了销售，因为让任何人续订黄页都很难。但这就是一家停止增长的公司的活儿：保住去年 90% 的收入。」\n\n这就是 0% 增长的组织病理学。时间一长，公司里塞满了满足于做这件事的人，而建造者都走了。然后当你终于有了正确的新产品，你已经没有能把它做出来或者卖出去的团队。\n\nAdobe 是 Lemkin 反复使用的案例。他当过 Adobe 的 VP，亲历过其中一次逆转。Adobe 指引 2027 财年 Creativity 订阅收入基本持平，ARR 增长约 3%。Harry Stebbings 在节目上把 CEO 的位子递给 Lemkin，问他怎么扭转。Lemkin 没接。「产品还是好的，但团队太慢了。」假设他们一月份写出一个伟大的计划，并且第三季度全部交付。他们也只是追上了一月份的世界。在 B2B 领域，一家慢公司有二十年可以这样混过去。现在不行了。\n\nLemkin 的检验标准很直接。看你第四季度交付了什么。如果其中没有任何东西改变了你的增长，就在董事会看到之前重做 2027 年的路线图。\n\n但这个问题的根子在人才，不在路线图。他给了 CHRO 一个可操作的检查：看你最近雇的十个人，以及他们为什么加入。如果大多数是为了稳定而来，你就有麻烦了。\n\n「在你推出下一个产品之前，先修好这个。」\n\nLemkin 把 AI 销售工具也放进了同一套逻辑。2026 年大家相信超级销售。AI 会把一个平庸的、什么都没准备的 AE 变成超人。这实现了。但没改变什么。每个竞争对手的销售都有同样的工具，所以「有备而来」只是底线。他不再投那些让人类在某项工作上变好一点的产品，他要投那些直接做掉整份工作的产品。\n\n「比较一下你的 AI 销售工具使用前后的赢单率和人均收入。如果都没动，把那笔预算放到一个能拥有整份工作的 agent 上。」\n\n另一个组织信号藏在 cross-sell 的失败里。Lemkin 在 Adobe 收购 EchoSign 时就在交易的另一边。当时的论点是 Adobe 的客户会采用它。但交叉销售比所有人预期的难得多，而那还是人类客户，至少认得品牌。现在 agents 已经决定了它们想要哪个工具。把红色的 Adobe logo 贴到它们没选的那个工具上，它们连 1% 都不会在乎。\n\n所以他给的买入或自建第二产品的检验是：问三个客户的 agent 去为那个活儿挑一个工具。如果你的产品没被提到，就把交叉销售从预测里拿掉。\n\n最后是 buyer 身份的变化。Lemkin 想拿起 Muse 说：「去帮我想办法处理这个审计软件。」他不想学导航，也不想记自己用的是哪个登录。如果你的产品挡了他的 agent，他会对你不满。所以你的产品的第一个用户可能是一个 agent，有一个登录名和一句指令。\n\n写在最后\n\n周一可以做三件事。第一，拉出最近十次招聘，标注候选人为何加入。如果「稳定」出现超过五次，暂停招聘，先处理内部的产品动能。第二，把 AI 销售工具的成本和赢单率、人均收入放在同一张表上。数字没动就砍掉，转投一个能独立完成跟进的 agent。第三，给一个通用 agent 开一个全新账户，给它一个真实任务，零帮助。把它卡住的地方在 Q1 修掉。这三件事都不需要新的预算，只需要你承认：0% 增长的团队只能做出 0% 增长的产品。",
+      "preview_hook": "Jason Lemkin 警告：0% 增长的公司开始雇佣 0% 增长的人，而当你终于有了新产品，你已没有能把它卖出去的团队。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-20T17:00:54+00:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 3,
+      "frontier_score": 3,
+      "score_reasoning": "以0%增长团队人才结构退化为核心，有具体案例但偏VC视角",
+      "total_score": 9,
       "is_featured": false
     },
     {
