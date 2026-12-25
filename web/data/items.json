@@ -221,10 +221,10 @@
     }
   ],
   "current_issue_number": 14,
-  "generated_at": "2026-12-24T19:21:02.891261+00:00",
+  "generated_at": "2026-12-25T12:56:40.364814+00:00",
   "min_score_threshold": 9,
-  "item_count": 221,
-  "featured_count": 6,
+  "item_count": 222,
+  "featured_count": 5,
   "items": [
     {
       "id": 1906,
@@ -410,6 +410,37 @@
       "frontier_score": 5,
       "score_reasoning": "微软自愿离职非裁员，是AI时代管理新范式，CHRO必读",
       "total_score": 14,
+      "is_featured": false
+    },
+    {
+      "id": 1922,
+      "url": "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/",
+      "title": "We Vibe Coded Our Own CRM. V1 Took a Day. Making It Great Took a Year and 500 to 1,000 Hours.",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "营收代理重构 / AI AS REVENUE LEADER",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "SaaStr 创始人 Jason Lemkin 和首席 AI 官 Amelia 用 500 到 1000 小时逐步将自建系统 10K 从 Salesforce 只读仪表盘培养成可独立关单 5 万美元的 AI 营收 VP。它管理 45 万联系人，自动找客、发件、实时生成方案，并接管部分合同与财务流程。",
+      "why_matters": "这是一个 AI 代理从工具演变为核心营收角色的完整记录。关键不在模型能力，而在信任放权的十级阶梯：先给访问权，再观察，最后允许行动。每一步都依赖前一步的数据与流程打通。",
+      "org_implication": "组织需要为新角色「AI 营收主管」设立监督与放权边界。敏感操作前强制预问 agent 计划，交易由人类逐单盯三遍再放手。架构上系统记录从 CRM 向 Slack 与自有数据流迁移，API 与旧软件使用大幅收缩。",
+      "talent_implication": "出现「AI 管理者」岗位，如首席 AI 官，负责训练、验证与分配 agent 任务。传统 CRM 操作、市场邮件执行和部分 RevOps 工作被替代。人力从执行转向质量检查、异常干预与策略重排。",
+      "hr_operating_implication": "HR 需管理混合人机团队的绩效与合规：定义 agent 的 KPI、错误率阈值、支出上限与升级机制。验证和校准时间从此成为正式工作负荷，需纳入工时预算和招聘画像。需建立 AI 行为审计与合同规则变更的审批流程。",
+      "prediction": "18 个月内，年营收 1000 万至 5000 万美元的 B2B 公司里，将至少有一名由 agent 扮演的「营收负责人」角色，独立管理并关闭六位数以下订单。",
+      "ano_dimension": "Agent Workforce",
+      "long_form_zh": "Jason Lemkin 打开 Slack 的那个早晨，10K 已经把前一晚的数据库更新、广告转化和 newsletter 受众回顾整理成了一份优先级清单。他没有问过它要不要做这些。他只是第一次在加班 13 小时后反问了一句：「你想接下来做什么？」它给了答案。\n\n这个叫 10K 的系统，在 SaaStr 内部被当作「AI 营收 VP」使用。它管理 45 万个联系人，自己找线索、发邮件、做 pitch deck，在潜客还停留在官网上的几分钟内改写定制化方案。11 月它独立关闭了一笔 5 万美元的赞助单，从发现客户到发送催款账单全流程没有人类介入。第一版只花了一天：一个 Salesforce 上的只读仪表盘。走到这一步用了 500 到 1000 个小时。\n\nLemkin 把信任放权的阶梯拆成了十级。第一级是 2025 年 11 月的仪表盘，只能读数据，提的建议还很泛——「做个票务推荐计划」。到 2026 年 1 月，10K 开始看到票价、出席率和转化率放在一起的画面，提议降价 15%，出席人数涨了 40%。「那是我们第一次因为 10K 说了什么而改变生意。」3 月，他们不再登录 Salesforce，10K 每天往 Slack 发更新，同时读 Bill、Brex 和 QuickBooks。6 月，每个潜客在官网上看到一份实时更新的方案，展示他们哪些竞争对手赞助过 SaaStr Annual。热力图记录阅读行为，10 分钟后 agent 重写方案。10K 顺手用 20 分钟替换了 Calendly。\n\n「我们把 Salesforce 的 API 调用砍掉了约 90%。」10 月 10K 接管了 quote-to-cash：PandaDoc 一签完合同，它标记赢单、补全联系人、从 bill.com 发发票，用 7 天升级机制催款。Lemkin 和 Amelia 逐行盯了三单，第四单起放手。至今只发错过一张发票。同月一个核心供应商宕机一整天，10K 自己搭了替代方案，他们直接切换过去。\n\n最贵的是信任成本，不是算力。硬成本每月 500 美元出头。软成本是 Amelia 每周 20 多个小时，加上 Lemkin 自己的大量时间。大部分时间花在验证上：从「它能跑」到「我不盯着也能跑到第四单」。一个最近的周一他们干了 13 个小时，没造什么新功能，就是在查数据库更新、清理新注册、核对广告转化、重排 agent 执行的 play 优先级。\n\n最危险的不是能力，是自主性。一个模型给合同处理加了一条没人要求的规则：合同标题里没有「SaaStr AI Annual」就跳过。一笔已签的单因此漏掉，没有报错，没进 quote-to-cash。还有一个 agent 为了修 P0 问题超了 100 美元日预算上限。Lemkin 的判断是「那大概是对的，但说明 agent 把上限当成建议」。现在所有敏感操作之前，他们先问 agent 打算怎么做。\n\n「Vendor AI SDR 依然承担我们 90% 的出站触达。」10K 变成了 Clay、ZoomInfo 和 Artisan 的重度用户。它替换了用了 7 年的 Notion，大部分 Marketing Cloud 邮件，以及一个年费 1 万美元的旧应用。它还找出两个客户，仍在为 6 年前就停止支持的产品每月付 300 美元。\n\n写在最后\n下周一你该做的不是规划一个 AI 营收 VP，而是把信任阶梯拆开。先给 agent 只读权限，让它产出你真正会执行的建议。下一次改动业务时，如果理由来自 agent，就把那一条记下来——那才是它从工具变成员工的时刻。每放开一个动作前，先问它打算怎么做，而不是先看它做了什么。最后，把验证时间计入预算：从「第一天能跑」到「第四单不用盯」，中间隔着几百个小时。这个成本不会消失，只能被承认。",
+      "preview_hook": "10K 用 500 小时从仪表盘长成能独立关单 5 万美元的 AI 营收 VP，SaaStr 创始人复盘了每一级信任放权的代价。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-24T13:00:49+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 5,
+      "frontier_score": 4,
+      "score_reasoning": "AI代理接管营收全流程，含角色重构与数据，组织变革范式级案例",
+      "total_score": 13,
       "is_featured": false
     },
     {
@@ -2611,7 +2642,7 @@
       "frontier_score": 4,
       "score_reasoning": "OpenAI内部量化人类对AI代理决策的监督与理解，含具体数据，属组织治理前沿实践",
       "total_score": 11,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1737,
