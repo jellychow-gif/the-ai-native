@@ -221,10 +221,10 @@
     }
   ],
   "current_issue_number": 14,
-  "generated_at": "2026-12-28T15:20:13.305320+00:00",
+  "generated_at": "2026-12-29T14:20:57.612424+00:00",
   "min_score_threshold": 9,
-  "item_count": 231,
-  "featured_count": 6,
+  "item_count": 232,
+  "featured_count": 5,
   "items": [
     {
       "id": 1936,
@@ -534,7 +534,7 @@
       "frontier_score": 4,
       "score_reasoning": "YC自身组织重构案例：12人团队9个月写400万行代码，4人做到千万ARR，招聘结构转向销售，具体数据丰富。",
       "total_score": 13,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1873,
@@ -1619,7 +1619,7 @@
       "frontier_score": 4,
       "score_reasoning": "YC内部组织AI化改造案例，含代码量、合伙人写代码等具体数据，对组织变革有借鉴",
       "total_score": 12,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1758,
@@ -2612,6 +2612,37 @@
       "score_reasoning": "Sendbird CEO的AI采纳框架:游戏化内部市场、Token治理、AI人才识别,直接重塑组织运作模式",
       "total_score": 12,
       "is_featured": false
+    },
+    {
+      "id": 1950,
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "source": "Lenny's Newsletter",
+      "source_type": "substack",
+      "section": "HR",
+      "hr_module": "组织设计",
+      "sub_tag": "AI同事化 / AI COWORKER",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "微软Copilot负责人Jacob Andreou在Lenny's Podcast详解了Copilot如何从'不算好产品'到通过Work IQ构建企业工作图谱、函数级工作流、Copilot Code等实践实现组织化落地。同时，Loom团队展示了用Codex和Cursor在六周内重建八年老应用的AI小团队工作法。",
+      "why_matters": "企业AI竞争焦点从模型能力转向上下文语义结构。微软Work IQ和Loom小团队实践共同揭示：组织能否将非结构化知识转化为AI可调用的工作图谱，以及能否让非工程角色直接参与构建，决定了AI落地的深度。",
+      "org_implication": "组织需从'工具迁移'转向'工作图谱构建'，用语义关系图替代组织架构图作为AI协作的基础。同时，Loom证明小而快的AI重构赌注可替代大型迁移项目，让职能团队在六周内验证新工作流。",
+      "talent_implication": "'技术岗'与'非技术岗'边界加速消失。设计师直接改代码、PM开PR、HR建仪表盘成为常态。招聘标准需从'岗位技能'转向'构建意愿与AI调用能力'，评估体系需认可跨职能直接贡献。",
+      "hr_operating_implication": "HR需从'培训员工使用工具'转向'搭建企业工作图谱'和'设计AI同事的角色与权限'。组织发展、绩效评估、入职流程都应采用小团队快速实验模式，而非长期咨询项目。",
+      "prediction": "到2026年底，超过30%的财富500强企业将建立正式的工作图谱团队，专门负责将组织隐性知识转化为AI可调用的结构化上下文。",
+      "ano_dimension": "Operating System",
+      "long_form_zh": "Jacob Andreou 打开的第一个界面不是模型评测，而是一张图。他称之为 Work IQ——微软 Copilot 正在构建的企业「工作图谱」。不是组织架构图，不是通讯录，而是每个人、每个文档、每次会议、每个决策之间实际发生关系的语义地图。Andreou 是微软执行副总裁，管 Copilot，历史上做过 Instagram 和 Snap 的产品。他在 Lenny's Podcast 上说了一句让很多 CHRO 会停下来重听的话：「对知识工作来说，上下文可能比智力更重要。」\n\n这句话的潜台词是：企业 AI 的竞争，已经从模型能力的军备竞赛转向谁能把企业内部的非结构化上下文结构化。GPT-3 有超凡的模型能力，但直到 chat 这个形态出现才被大众接受；Claude Code 真正有用是在 Opus 4.5 到来之后。模型是必要条件，产品形状才是充分条件。微软内部的结论是，Copilot 七八个月前还不是一个好产品。Andreou 的团队没有继续堆功能，而是先回到基础评价、质量改进、客户特定修复，以及为财务、销售、HR 做的函数级工作流。\n\n「你必须先赢得创新的权利。」这是 Andreou 在节目里反复强调的。Copilot 团队先做的是把 Office 套件完整接入，让用 Copilot 的人能和用独立 Word 的同事编辑同一份文档，不需要全公司一次性切换工具。这也是一个组织信号：AI 的落地不是推翻现有工作界面，而是在现有工作界面里长出 AI 同事。Andreou 从社交产品里学到的原则直接搬了过来——保护私密对话、避免不必要的公开信号。聊天必须是一个可以安全地进行混乱思考的地方，尤其当模型本身也是系统中的一个活跃参与者。\n\n微软的 Work IQ 要回答的问题是：当每个人都有一个 AI 同事时，这个 AI 同事怎么知道该知道什么？答案不是给它更高的 IQ，而是给它一张语义地图。这张地图让 Copilot 理解「这个项目和那个项目的关系」「这个人上周在哪个文档里做了哪个决定」「这次会议实际改变了什么」。Andreou 的团队在财务、销售、HR 三个职能上先做函数级工作流，因为这些职能的工作流最清晰、最可重复。\n\nLoom 的实验则从另一个方向验证了同一个判断：小团队用 Codex 和 Cursor，六周内重建了一个八年历史的 Electron 应用，第一天就做出了可用版本。工程师 Zach Waugh 和设计师 Rick Messer 没有做十八个月的迁移项目，而是把调试面板先暴露出来，让设计师直接在真实应用上调整参数，而不是在 mockup 上标注。产品经理和设计师现在自己开 pull request，而不是在 Jira 里提 ticket。Loom 的实践表明，AI 让「小而快的赌注」变得可能，而这反过来改变了团队的结构——不是给每个人配 AI 助手，而是让每个人都变成能直接动手的构建者。\n\nAndreou 特别提到 Copilot Code 的意义：让非开发者能在企业安全租户内的云端写代码，而不是给知识工作者开放本地机器。他的用户研究负责人用 Copilot Code 做了一个仪表盘，替代了原本通过邮件发送的 PDF 附件。这个细节值得 CHRO 注意：AI 同事的落地不是培训员工使用新工具，而是改变「谁可以构建」的边界。当 HR 能自己构建招聘漏斗仪表盘，当财务能自己构建预算追踪器，组织的分工逻辑就变了。\n\n但 Andreou 也提醒，自主性在家庭场景和工作场景是完全不同的难度。他看到 OpenClaw 能自己修复家庭安全摄像头而不需要凭据时很兴奋，但作为一个微软高管，他立刻意识到把同等级别的自主性带进工作场所「极其困难」。Agent 的人格必须匹配它的角色。微软消费版 Copilot 教会了团队表达和情感的重要性。Autopilot 想要可定制、可表达，向 Clippy 致敬，但不要过于可爱，不要借用迪士尼或皮克斯的风格。在企业场景里，AI 同事的性格设计是严肃的产品决策。\n\n写在最后\n\nCHRO 该做什么？三件事。第一，别再问「我们该买哪个模型」，开始问「我们的工作图谱在哪里」。企业 AI 的护城河是上下文的语义结构，不是模型的参数规模。第二，用六周的小赌注测试组织重构。Loom 证明了小团队加上 AI 可以在极短时间内重建核心产品，HR 应该用同样的方式测试招聘流程、绩效流程、入职流程的 AI 重构——不是十八个月的咨询项目，是六周的实验。第三，重新定义「谁能构建」。当设计师能修像素、PM 能开 PR、HR 能建仪表盘，「技术岗」和「非技术岗」的边界在消失。招聘标准、晋升通道、绩效评估都需要跟上。AI 同事不是未来的事，是现在的同事。",
+      "preview_hook": "微软Copilot负责人：企业AI的胜负不在模型智商，而在Work IQ这张'工作图谱'。",
+      "author": "Lenny Rachitsky",
+      "published_at": "2026-12-28T16:01:03+00:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 4,
+      "frontier_score": 4,
+      "score_reasoning": "微软Copilot组织化落地与Loom小团队AI重构，含具体实践与数据锚点",
+      "total_score": 11,
+      "is_featured": true
     },
     {
       "id": 1943,
