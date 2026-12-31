@@ -221,9 +221,9 @@
     }
   ],
   "current_issue_number": 14,
-  "generated_at": "2026-12-30T13:32:08.161836+00:00",
+  "generated_at": "2026-12-31T13:46:48.993197+00:00",
   "min_score_threshold": 9,
-  "item_count": 234,
+  "item_count": 236,
   "featured_count": 5,
   "items": [
     {
@@ -286,7 +286,7 @@
       "frontier_score": 5,
       "score_reasoning": "AI代理作为采购决策者的实证数据，重塑组织采购与GTM范式",
       "total_score": 14,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1905,
@@ -317,7 +317,7 @@
       "frontier_score": 5,
       "score_reasoning": "AI代理重构组织分工与采购决策，含30→21代理、56%→8%逾期等硬数据，范式级案例",
       "total_score": 14,
-      "is_featured": true
+      "is_featured": false
     },
     {
       "id": 1651,
@@ -472,7 +472,7 @@
       "frontier_score": 4,
       "score_reasoning": "3人21智能体重构组织，营收+60%，含DSO、催收等硬数据，前沿实践",
       "total_score": 13,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1941,
@@ -503,7 +503,7 @@
       "frontier_score": 4,
       "score_reasoning": "Cloudflare裁员后人效675K美元/人，多公司对比数据，组织重构范式",
       "total_score": 13,
-      "is_featured": false
+      "is_featured": true
     },
     {
       "id": 1922,
@@ -1526,6 +1526,37 @@
       "frontier_score": 4,
       "score_reasoning": "创业公司用$257/月AI agents替代营销+CS职能,明确重组岗位,有具体数据和实施路径。",
       "total_score": 13,
+      "is_featured": false
+    },
+    {
+      "id": 1961,
+      "url": "https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/",
+      "title": "Your Agents Will Pick Your Next Vendors. Most Vendors Aren’t Ready.",
+      "source": "SaaStr",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "代理采购 / AGENT-DRIVEN BUYING",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "10K 的 AI VP of Revenue 在公开场合说别买 Granola，先等新版。这家公司现在让 agent 决定所有软件采购，agent 自己关 Zap、自己存 Salesforce 数据、自己喊停续约。Ask10K 已评 2,186 个 B2B 应用，仅 23 个拿到 Buy。",
+      "why_matters": "采购决策权正在从人转移到 agent。agent 读 API 文档、定价页和真实用量，而不是 demo 和 QBR。供应商的对手不再是竞品销售，而是客户内部的 agent 和工程团队。续约逻辑从年度评估变成持续评估。",
+      "org_implication": "买软件的职能从采购部和业务线移向 agent 编排层。组织需要把每个工具的 footprint 视为可被 agent 随时接管或抹掉的动态资产。续约和预算审批变成 agent 的持续输出，而非年度决策。",
+      "talent_implication": "销售和客户成功岗位被重新定义。谁能把 API 文档写到 agent 可直接执行、把定价做到无需人工、把 QBR 变成 agent 可读的用量信号，谁就能活下来。传统 demo 和关系型销售加速贬值。",
+      "hr_operating_implication": "HR 要为新职能建岗：agent 采购产品经理、agent 体验工程师、用量数据架构师。培训重心从销售技能转向 API 设计和 agent 可调用文档。绩效指标从续约率转向 agent 接管率和自主迁移完成度。",
+      "prediction": "两年内，B2B 软件采购中 agent 直接否决或推荐的比例超过一半，Ask10K 类评分工具成为像 G2 一样的标准入口。",
+      "ano_dimension": "Organization Design",
+      "long_form_zh": "Granola 总部那间会议室里，100 多个 GTM 负责人盯着大屏幕。10K 的 AI VP of Revenue 被问到：「我们该不该买 Granola？」Granola 的 VP of Sales 就坐在旁边。答案干脆：产品不错，bot 不入会，线下会议体验好，和 HubSpot 集成比 Salesforce 顺。但今天别买。等。\n\n一周后 Granola 发新版。我们的 agent 早就说过等。一个足够强的销售也许还能拿下这一单，但请注意谁先开口。在任何人类张嘴之前，agent 已经给了结论。这就是我们现在买软件的第一步。不是未来式，是进行时。\n\n我们不是例外。需要工具时，10K 要么自己列供应商，要么我们问它该选谁。它知道每一分钱的去向、每一条工作流、每一套跑在什么系统上。它不一定全对，但我们几乎照单全收。它自己掐掉了我们最后一个 Zapier Zap，事后我们才知道。它一声不吭地在 Postgres 存了一份完整的 Salesforce 数据副本。我们的 agent 会主动说该离开哪个供应商，尤其是涨价之后。我们预估迁移要一周，它说 5 点前能搞定。\n\n今年至少 3 个外部付费 agent 不会续约。没有哪家供应商做错了什么大事。他们死在三处：一年里产品进步不够；被我们的其他 agent 接管了地盘；我们自己造了出来。没有愤怒的 churn call，没有挽留话术。工作量一点一点挪走，到续约日，只剩一纸空壳。\n\n所以 CIO 愿意签 50 万美元的 agent 合同，但只签一年。他们不知道第二年要什么，因为到时候 agent 会重新决定。\n\n「Plan on 100% of your deals being at risk every year. The agent does not re-evaluate at renewal time. It re-evaluates continuously.」\n\n不是续约时评估，是每一秒都在评估。\n\n没人看你的 demo。agent 评估供应商时，读的是四样东西：API 和 MCP 文档——能不能端到端自己干完活，中间没有人肉登录；定价页——不约电话能不能算明白你收多少钱；你在我们系统里的真实用量——不是你 QBR 的幻灯片，两年里没有一场 QBR 多提供过一分钟价值；以及，是不是非得人坐在 UI 前面才能用。\n\n如果你的应用必须有人类守在界面前才能交付价值，你就是在和永不停机的 agent 抢地盘。你会安静地输掉。\n\n「If your app needs a person sitting in a UI to deliver its value, you are competing for footprint against agents that never stop.」\n\n我们把这个判断做成了产品。Ask10K 让 agent 用同样的问题给 B2B 应用打分，已经评了 2,186 个应用。只有 23 个拿到 Buy。大多数供应商没败在什么未来测试里，他们败在正在运行的那场考试里。\n\n写在最后\n\n周一开始，把你们公司的采购流程倒过来。别先约销售 demo，先给 agent 一份能自己读完的 API 文档和公开定价。让 AI 用你真实的用量数据打分，而不是叫客户经理做 QBR。一年合同是常态，别锁三年。供应商的竞争对象已经不是同行，而是客户自己的 agent 和工程团队。",
+      "preview_hook": "10K 的 VP of Revenue 当着 100 位 GTM 领导的面拒绝了 Granola——先让 agent 给供应商打分，再叫销售进门。",
+      "author": "Jason Lemkin",
+      "published_at": "2026-12-30T16:10:08+00:00",
+      "issue_number": null,
+      "perspective_score": 4,
+      "practice_score": 4,
+      "frontier_score": 4,
+      "score_reasoning": "AI代理主导采购决策，重塑供应商评估与续约逻辑，对组织采购职能有范式级启示",
+      "total_score": 12,
       "is_featured": false
     },
     {
@@ -5153,6 +5184,37 @@
       "frontier_score": 3,
       "score_reasoning": "Nadella战略框架高度,但案例深度不足,需完整playbook验证",
       "total_score": 10,
+      "is_featured": false
+    },
+    {
+      "id": 1965,
+      "url": "https://eightfold.ai/blog/healthcare-cant-hire-its-way-out-of-the-clinical-gap/",
+      "title": "Healthcare can’t hire its way out of the clinical gap.",
+      "source": "Eightfold AI",
+      "source_type": "rss",
+      "section": "Industry",
+      "hr_module": null,
+      "sub_tag": "技能型人才规划 / SKILLS-BASED PLANNING",
+      "hook": null,
+      "summary": null,
+      "implication": null,
+      "what_happened": "Josh Bersin公司发布《医疗AI时代的临床缺口》报告，基于Eightfold数据。数据显示护士流失率18%、每人流失成本6万美元，医生缺口2039年超20万，而80%医疗机构把技术整合列为头号障碍。报告提出从工作分析、内部培养到证据招聘的新路径。",
+      "why_matters": "医疗行业长期用招聘填临床缺口，但缺口结构已变：护士缺口收窄，医生缺口扩大，AI采用加速。人才规划必须从招聘驱动转向技能驱动，否则永远追不上流失成本。",
+      "org_implication": "组织规划从按岗位招聘转向技能邻接与内部流动。CHRO必须能回答工作浪费、空缺成本和内部邻接三个问题，组织结构上需打破传统护理晋升的单一路径。",
+      "talent_implication": "未来护士需要AI素养与临床技能并行。招聘从简历转向结构化评估和证据，内部转岗成为核心人才管道。AI面试官接管初筛，招聘人员保留最终决策。",
+      "hr_operating_implication": "HR系统需从记录历史转向技能图谱和邻接分析。劳动力规划与内部流动模块必须实时更新，AI面试工具融入ATS。招聘团队角色从筛选者变为决策者。",
+      "prediction": "未来三年，领先医疗系统将把临床人才规划预算的至少20%从外部招聘转向内部技能图谱与邻接培训。",
+      "ano_dimension": "Talent",
+      "long_form_zh": "一家医疗系统的CHRO在周一的执行会上打开一份报告。屏幕上是一张条形图：护士花在执照范围内工作上的时间不到60%。她没有先看招聘漏斗，也没有打开猎头邮件。她问的是：剩下的40%去了哪里？\n\n这不是一个招聘问题。但过去十年，医疗行业一直用招聘回答所有问题。更多职位、更高猎头费、更大签约奖金。结果呢？2025年护士流失率18%，每流失一名床边护士，医院损失约6万美元。一个医疗系统靠招聘跑不赢这个数学。\n\n《医疗AI时代的临床缺口》这份由Josh Bersin公司发布的新研究报告把旧剧本拆了。注册护士的缺口预计会从2028年的8%收窄到2039年的3%。但医生缺口到2039年会超过20万。执业护士角色到2035年预计增长41%。缺口不是一个，是几个，朝不同方向移动。\n\nAI跑得比劳动力快。医疗行业采用AI的速度是整体经济的2.2倍。81%的医生现在使用AI，2023年这个数字是38%。「技术不是瓶颈，技术周围的工作才是。」80%的医疗机构把技术整合列为头号障碍，其他行业这个比例是39%。27%的医生没有接受过任何AI培训，92%的医生想要更多。\n\n领先的医疗系统从工作开始，而不是从招聘计划开始。报告中一家系统在选任何技术之前，先发现护士花在执照内工作上的时间不到60%。医生每花一小时看病人，要花两小时做行政工作。这是你已经付了钱却常常拿不到的产能。\n\n研究指向三个每个CHRO和护理负责人必须能回答的问题：临床医生在哪里把时间浪费在低于执照的工作上？哪些空缺岗位的代价最高？谁离你填不上的岗位只差一步？「没有一个问题是招聘问题，但它们全都改变你要招聘谁。」\n\n答案指向两个动作。第一，从内部培养。能填补明天岗位的人往往已经在你公司，只差一两个技能。Bersin公司2022年的分析发现，再培训相邻岗位的工人可以补上护理供给缺口的三分之一。从前线岗位通向护理和高级执业岗位的职业路径，把留存变成产能。第二，基于能力证据招聘。当角色变化快过职位描述，简历不再是可靠信号。结构化、一致性的评估帮助临床招聘经理保持判断力。\n\n这一切都取决于技能层面的可见性。很多HR系统记录发生了什么，但不显示你的人接下来能做什么。Eightfold的平台训练在超过10亿份职业档案上，给人才和临床领导者一个跨组织内外劳动力市场的角色、技能和邻接视图。它做三件事：劳动力规划，看临床角色中哪些技能在上升、哪些在衰落，你的缺口会在哪里打开；内部流动，绘制从前线岗位到护理和高级执业岗位的路径；临床招聘，AI面试官可以全天候对每个申请人进行结构化面试。每个候选人都得到九点钟的面试。你的招聘人员做每个决定。\n\n写在最后\n周一早上，调出你最大的临床缺口数据。不要看招聘漏斗。问三个问题：这些岗位的员工把多少时间花在执照以下？哪个空缺岗位每小时烧钱最多？内部谁离这个岗位只差一个技能？如果第三个问题的答案少于五个人，你的技能库还没打开。先做技能邻接映射，再谈招聘。",
+      "preview_hook": "护士流失率18%，每人离职成本6万美元，招聘填不上这个坑。Bersin报告给出答案：先看工作，再看技能邻接，再谈招聘。",
+      "author": "Eightfold AI",
+      "published_at": "2026-12-30T18:05:06+00:00",
+      "issue_number": null,
+      "perspective_score": 3,
+      "practice_score": 3,
+      "frontier_score": 3,
+      "score_reasoning": "以技能而非岗位重构临床人才规划，含流失成本与内部转岗数据，但为厂商软文。",
+      "total_score": 9,
       "is_featured": false
     },
     {
