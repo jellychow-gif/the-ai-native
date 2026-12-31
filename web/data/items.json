@@ -1,10 +1,24 @@
 {
   "issue": {
-    "number": "14",
-    "date_iso": "2026-12-25",
-    "date_label": "Dec 25, 2026"
+    "number": "15",
+    "date_iso": "2027-01-01",
+    "date_label": "Jan 1, 2027"
   },
   "issues": [
+    {
+      "number": 15,
+      "date_iso": "2027-01-01",
+      "date_label": "Jan 1, 2027",
+      "frozen_at": "2026-12-31 20:21:42",
+      "item_count": 5,
+      "item_ids": [
+        1954,
+        1950,
+        1943,
+        1936,
+        1941
+      ]
+    },
     {
       "number": 14,
       "date_iso": "2026-12-25",
@@ -220,8 +234,8 @@
       ]
     }
   ],
-  "current_issue_number": 14,
-  "generated_at": "2026-12-31T13:46:48.993197+00:00",
+  "current_issue_number": 15,
+  "generated_at": "2026-12-31T20:21:42.419783+00:00",
   "min_score_threshold": 9,
   "item_count": 236,
   "featured_count": 5,
@@ -249,7 +263,7 @@
       "preview_hook": "METR 向 Anthropic 注入 861 个流氓代理，一半以上未被察觉。43,000 个智能体在跑，却没有足够的人来管。",
       "author": "joshbersin",
       "published_at": "2026-12-27T17:52:52+00:00",
-      "issue_number": null,
+      "issue_number": 15,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 5,
@@ -466,7 +480,7 @@
       "preview_hook": "一个营收+60%的公司只有3个人类和21个Agent，来自SaaStr的Jason Lemkin披露了催收DSO从70天降到3天、报价到现金全自动跑的完整配方。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-29T15:00:48+00:00",
-      "issue_number": null,
+      "issue_number": 15,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -497,7 +511,7 @@
       "preview_hook": "Cloudflare 裁员 20% 后，人效冲到 67.5 万美元/人、增速 39%。你的公司离这条线还差 17% 到 36%。",
       "author": "Jason Lemkin",
       "published_at": "2026-12-27T15:00:01+00:00",
-      "issue_number": null,
+      "issue_number": 15,
       "perspective_score": 4,
       "practice_score": 5,
       "frontier_score": 4,
@@ -2729,7 +2743,7 @@
       "preview_hook": "微软Copilot负责人：企业AI的胜负不在模型智商，而在Work IQ这张'工作图谱'。",
       "author": "Lenny Rachitsky",
       "published_at": "2026-12-28T16:01:03+00:00",
-      "issue_number": null,
+      "issue_number": 15,
       "perspective_score": 3,
       "practice_score": 4,
       "frontier_score": 4,
@@ -2760,7 +2774,7 @@
       "preview_hook": "Loom 设计师和 PM 直接写代码，六周重写 Mac 应用，50,000 行 PR 怎么合并",
       "author": "Claire Vo",
       "published_at": "2026-12-28T13:02:52+00:00",
-      "issue_number": null,
+      "issue_number": 15,
       "perspective_score": 3,
       "practice_score": 4,
       "frontier_score": 4,
